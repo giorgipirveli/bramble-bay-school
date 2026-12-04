@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#102e35">
+  <title>Harbor Run · Future School</title>
+  <link rel="stylesheet" href="harbor.css">
+  <script src="harbor.js" defer></script>
+</head>
+<body>
+  <header class="top"><a href="../index.html" class="home"><span aria-hidden="true">←</span> Future School</a><span class="masthead">Bramble Bay Ferry Co.</span></header>
+  <main>
+    <div class="titleline"><div><p class="section-label">The island supply run</p><h1>Harbor <em>Run</em></h1></div><nav aria-label="Crossings" id="routes"></nav></div>
+    <section class="theater" aria-labelledby="port"><div class="scene" id="scene"><canvas id="waterfront" aria-hidden="true"></canvas>
+      <div class="port"><span class="position-light"></span><span id="port">East Quay</span></div>
+      <div class="weather" id="weather">Morning tide</div>
+      <div id="slots" aria-label="Ferry cargo holds"></div>
+      <span class="shipname" aria-hidden="true">M.V. WREN</span>
+    </div>
+    <div class="dispatch"><div class="postmark" aria-hidden="true">✦</div><div><p id="crossing" class="section-label"></p><h2 id="mission"></h2><p id="order"></p></div></div>
+    </section>
+    <noscript><p>This game needs JavaScript to move cargo and sail the ferry. Enable JavaScript in your browser and reopen it.</p></noscript>
+    <div class="workbench">
+      <section class="quay" aria-labelledby="quay-heading"><div class="bench-title"><h2 id="quay-heading">On the quay</h2><span>One of each crate</span></div><p class="instruction" id="load-help">Tap a crate to load it. Tap a hold on the boat to unload it.</p><div id="cargo" class="cargo"></div></section>
+      <section class="shiplog" aria-labelledby="log-heading"><div class="bench-title"><h2 id="log-heading">Ship’s book</h2><span>Game coins</span></div>
+      <dl><div><dt>Deck weight</dt><dd id="weight">0</dd></div><div><dt>Island pays</dt><dd id="gross">0</dd></div><div><dt>Handling + fuel</dt><dd id="cost">0</dd></div><div class="net"><dt>Left after costs</dt><dd id="net">0</dd></div></dl>
+      <button id="sail" class="primary" type="button">Set sail <span aria-hidden="true">→</span></button></section>
+    </div>
+    <p class="feedback" role="status" id="feedback" aria-live="polite" aria-atomic="true"></p>
+    <section id="receipt" hidden aria-labelledby="result-title" class="receipt"><div><p class="section-label" id="destination"></p><h2 id="result-title" tabindex="-1"></h2><p id="result-note"></p><p id="comparison"></p></div><div class="actions"><button id="next" class="primary" type="button"></button><button id="replay" class="secondary" type="button">Change my cargo</button><a id="save-run" class="download" download>Download this crossing</a></div></section>
+    <section hidden id="voyage-log" class="voyage-log" aria-labelledby="log-title"><div class="bench-title"><h2 id="log-title">My ship’s log</h2><span>M.V. Wren</span></div><p id="log-storage"></p><div id="log-entries"></div></section>
+    <footer><span>Bramble Bay · Island ferry service</span><button id="motion" class="text-button" type="button" aria-pressed="false">Pause scene motion</button></footer>
+  </main>
+</body>
+</html>

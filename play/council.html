@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#153b40"><title>Harbour Council · Bramble Bay</title><link rel="stylesheet" href="council.css"><script defer src="council.js"></script></head>
+<body><a class="skip" href="#table">Skip to the council table</a><header class="mast"><a href="../index.html">← Bramble Bay</a><b>Harbour Council</b><a href="../curriculum/founding-studios.html">Studio weeks</a></header>
+<main><div class="titleline"><div><p class="kicker">Public works · Weeks 1–12</p><h1>Harbour <em>Council</em></h1></div><div class="chart-picker"><button type="button" id="choose-week" aria-expanded="false" aria-controls="week-links">Choose a council week ▾</button><nav id="week-links" aria-label="Council weeks" hidden>
+<a id="week-1" href="#week-1">1 · Start with evidence</a>
+<a id="week-2" href="#week-2">2 · Read a budget</a>
+<a id="week-3" href="#week-3">3 · Scale a plan</a>
+<a id="week-4" href="#week-4">4 · The same whole</a>
+<a id="week-5" href="#week-5">5 · Add shares fairly</a>
+<a id="week-6" href="#week-6">6 · Decide with mixed amounts</a>
+<a id="week-7" href="#week-7">7 · Find a part of a part</a>
+<a id="week-8" href="#week-8">8 · Share unit fractions</a>
+<a id="week-9" href="#week-9">9 · Build a reserve</a>
+<a id="week-10" href="#week-10">10 · Measure what fits</a>
+<a id="week-11" href="#week-11">11 · Build for volume</a>
+<a id="week-12" href="#week-12">12 · Defend a budget</a>
+</nav></div></div>
+<noscript><p class="noscript">Turn on JavaScript to play the simulation. The <a href="../curriculum/founding-studios.html">founding studio weeks</a> include paper versions of the council decisions.</p></noscript>
+<div class="chamber"><section class="harbour" id="scene" aria-labelledby="place"><img src="../art/bramble-bay.jpg" alt="Bramble Bay with the lighthouse, dock, market and village." width="1536" height="1024"><div class="scene-cap"><div class="week-no" id="week-no">Week 1</div><h2 id="place">Arrival quay</h2></div><span class="pulse" aria-hidden="true"></span><div class="dispatch"><p class="speaker" id="speaker">Dock host</p><p id="ask"></p></div></section>
+<section class="table" id="table" aria-labelledby="mission" tabindex="-1"><p class="stage" id="stage"></p><h2 id="mission">Take a council seat</h2><p id="role"></p>
+<details class="fieldbook" id="fieldbook" open><summary>Open the resident file</summary><div id="evidence"></div></details>
+<div id="choices" class="choices"></div><section class="workbench" aria-label="Model of the decision"><div id="model"></div><p id="model-note"></p></section>
+<div class="purse"><div><strong>Council purse</strong><output id="ledger"></output></div><div class="ledger-line" aria-hidden="true"><span id="spent-bar"></span><span id="reserve-bar"></span></div><p id="budget-line"></p></div>
+<div class="decision"><button class="seal" id="submit" type="button">Present this plan <span aria-hidden="true">↗</span></button><button class="second" id="reset" type="button">Clear this table</button></div>
+<div id="response" class="response" role="status" aria-live="polite" aria-atomic="true"></div><button class="next" id="next" type="button" hidden>Open the changed brief</button><button class="second" id="back-round" type="button" hidden>Revisit the first brief</button></section></div>
+<section class="minutes"><div><p class="kicker">Your island record</p><h2>Council minutes</h2><p id="record-count"></p><div class="file-actions"><button id="download" type="button">Download minutes</button><label class="import-label" for="upload">Restore minutes</label><input id="upload" type="file" accept="application/json,.json"></div><p id="file-status" role="status"></p></div>
+<details class="ledger-book"><summary>Read this device’s minutes</summary><ol id="journal"></ol></details></section>
+<a class="reference" id="lesson" href="../curriculum/founding-studios.html#week-1">Open this week’s studio work</a><nav aria-label="Continue studying on your own" style="padding:1rem;text-align:center"><a data-return-to-day href="school.html">Return to my school day →</a></nav></main><script src="return-to-day.js"></script></body></html>

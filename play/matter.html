@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#182d2e">
+  <title>The Matter Bureau · Future School</title>
+  <link rel="stylesheet" href="matter.css">
+  <script defer src="matter.js"></script>
+</head>
+<body>
+  <header><a href="../index.html">← &nbsp;Future School</a><span>Field Sciences &nbsp;/&nbsp; Bramble Bay</span></header>
+  <main>
+    <div class="title-row"><div><p class="kicker">Desk of material mysteries</p><h1>The Matter <i>Bureau</i></h1></div><nav id="files" aria-label="Investigation files"></nav></div>
+    <p class="mission-lede" id="mission-lede"></p>
+    <div class="spread">
+      <section class="machine" aria-label="Observation bench">
+        <div class="face"><span class="pilot" aria-hidden="true"></span> Observation bench <span id="file-number"></span></div>
+        <div class="stage"><canvas id="glass" aria-label="Illustrated specimen viewer. Drag across a sample, or focus the viewer and use the arrow keys to move its lens." tabindex="0"></canvas><span class="stamp" id="view-stamp"></span></div>
+        <div class="controls"><div><p class="dial-label">Instrument</p><div class="buttons" id="tools"></div></div><div><p class="dial-label">Recording</p><div class="buttons film" id="times"></div></div></div>
+        <div class="observation"><div><p class="kicker">What you can observe</p><p id="readout" tabindex="-1" aria-live="polite"></p></div><button type="button" id="pin">Pin this clue</button></div>
+      </section>
+      <aside class="folder"><div class="tab" id="case-tab"></div><div class="folder-body"><p class="kicker">Investigator’s file</p><h2 id="case-title"></h2><p id="brief"></p><blockquote><span>The first report</span><q id="rumor"></q></blockquote><p id="lead"></p>
+      <div id="pockets"><h3>Pinned evidence</h3><p id="empty">Your evidence goes here.</p><ul id="pins"></ul></div>
+      <div class="file-actions"><button type="button" id="review">Revise the report →</button></div></div></aside>
+    </div>
+    <div id="feedback" role="status" aria-live="polite"></div>
+    <section class="verdict" id="verdict" hidden aria-labelledby="verdict-title"><div><p class="kicker">Your conclusion</p><h2 id="verdict-title" tabindex="-1">What fits the evidence?</h2><p id="verdict-copy">Choose the claim you can support with your pinned observations.</p></div><div class="claim-stamps" id="claims"></div></section>
+    <section class="solved" id="solved" hidden aria-labelledby="closing"><div><p class="kicker">Filed in the casebook</p><h2 id="closing" tabindex="-1"></h2><p id="finding"></p><p id="limit"></p></div><button id="next-file" type="button"></button></section>
+    <noscript><p>Enable JavaScript to operate the instruments and open the evidence files.</p></noscript>
+    <footer><span>Illustrated, fictional case records. Scale readings are to the nearest gram. <a href="https://www.nextgenscience.org/topic-arrangement/5structure-and-properties-matter">Science learning goals</a></span><button id="motion" type="button" aria-pressed="false">Pause motion</button></footer>
+  </main>
+</body>
+</html>
