@@ -1,0 +1,88 @@
+/* Future School · Mathematics staff pages. Plain and printable. */
+:root{--ink:#172d24;--muted:#43594e;--green:#174d3b;--forest:#103328;--mint:#d9f0df;--cream:#f8f7ef;--white:#fffef9;--orange:#ffb76f;--purple:#dcdafa;--line:#c6d8cb;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.5}
+.wrap{max-width:900px;margin:0 auto;padding:0 20px}
+a{color:var(--green)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.top{background:var(--purple);border-bottom:4px solid var(--forest);padding:22px 0 18px}
+.crumb{margin:0 0 8px;font-size:.92rem;font-weight:600}
+h1{font-size:clamp(1.5rem,4vw,2.1rem);line-height:1.15;margin:0 0 8px;color:var(--forest)}
+.lede{margin:0;max-width:70ch}
+main{padding:22px 20px 36px}
+section{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:18px 22px;margin:0 0 20px}
+h2{font-size:1.35rem;margin:0 0 10px;color:var(--forest)}
+h3{font-size:1.08rem;margin:18px 0 8px;color:var(--forest)}
+h4{font-size:.98rem;margin:16px 0 6px;color:var(--green)}
+ul,ol{padding-left:24px}
+li+li{margin-top:4px}
+table{border-collapse:collapse;width:100%;margin:10px 0}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+thead{background:var(--mint)}
+td:first-child,th:first-child{width:5.5em}
+.key .kq{color:var(--muted)}
+.key .ka{display:inline-block;background:var(--mint);border-radius:6px;padding:0 7px}
+.work,.shows{color:var(--muted);font-size:.95rem}
+.shows{display:block}
+.form{border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:12px 0;background:var(--cream)}
+.paper li{margin-top:10px}
+summary{cursor:pointer;font-weight:600;color:var(--green)}
+.weeks{list-style:none;padding:0;display:grid;gap:8px}
+.weeks li{border:1px solid var(--line);border-radius:10px;padding:10px 14px;background:var(--cream)}
+.weeks a{font-weight:700}
+.sub{display:block;color:var(--muted);font-size:.93rem}
+code{background:var(--mint);border-radius:4px;padding:0 5px}
+.foot{padding:6px 20px 30px;color:var(--muted);font-size:.93rem;display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between}
+.chart{display:block;width:100%;max-width:340px;height:auto;margin:8px 0;background:#fff;border:1px solid var(--line);border-radius:8px}
+.chart .grid{stroke:#c6d8cb;stroke-width:1}
+.chart .tick,.chart .lab{font-size:11px;fill:#172d24}
+.chart .bar{fill:#174d3b}
+.chart .b1{fill:#ffb76f}
+.chart .axis{stroke:#172d24;stroke-width:1.5;fill:none}
+.chart .thin{stroke:#172d24;stroke-width:.7;fill:none}
+.chart .edge{stroke:#172d24;stroke-width:1.5;fill:none}
+.chart .edge.fill{fill:#eef7f0}
+.chart .dot{fill:#9a3412}
+.chart .dot.second{fill:#174d3b}
+.chart .dot.spare{fill:#ffb76f;stroke:#9a3412;stroke-width:1}
+.chart .strong{font-weight:700;font-size:12px}
+.chart .cell{fill:#fff;stroke:#172d24;stroke-width:.8}
+.chart .shade{fill:#7fc59a}
+.chart rect.shade{stroke:none;fill:#7fc59a;fill-opacity:.75}
+.chart rect.both{stroke:none}
+.chart .cell.shade{fill:#7fc59a;fill-opacity:1;stroke:#172d24}
+.chart .shade2,.chart .cell.shade2{fill:#ffb76f}
+.chart rect.shade2{fill-opacity:.7}
+.chart .cell.shade2{fill-opacity:1}
+.chart .both{fill:#174d3b;fill-opacity:.85}
+.chart .path{fill:none;stroke:#9a3412;stroke-width:2}
+.chart .path.second{stroke:#174d3b;stroke-dasharray:5 3}
+.chart .cross{stroke:#174d3b;stroke-width:2.2;fill:none}
+.chart .face{fill:#d9f0df;stroke:#172d24;stroke-width:1.3}
+.chart .face.top{fill:#eef7f0}
+.chart .face.side{fill:#b9dcc4}
+.chart .reserve{fill:#dcdafa;stroke:#172d24;stroke-width:.8}
+.chart .cost{fill:#174d3b}
+.chart .cost.c1{fill:#ffb76f}
+.chart .limit{stroke:#9a3412;stroke-width:2;stroke-dasharray:4 3}
+.chart .marker{fill:#ffb76f;stroke:#9a3412;stroke-width:2.5}
+table.data{border-collapse:collapse;margin:8px 0;font-size:.97rem;min-width:240px;width:auto}
+table.data td:first-child,table.data th:first-child{width:auto}
+table.data caption{text-align:left;color:#43594e;font-size:.93rem;padding-bottom:4px}
+table.data th,table.data td{border:1px solid #c6d8cb;padding:4px 12px;text-align:right}
+table.data thead{background:#d9f0df}
+table.data tr.meet td{background:#fff1dd;font-weight:700}
+.map td:first-child,.map th:first-child{width:30%}.map td:last-child{width:22%;font-size:.93rem}
+.cover td:first-child,.cover th:first-child{width:8em}
+.later{color:var(--muted);font-weight:400}
+@media (max-width:640px){.map thead{display:none}.map tr,.map td{display:block;width:auto!important}.map td{border-top:0}.map tr{border-top:2px solid var(--line);margin-bottom:8px}}
+.record{font-size:.92rem}
+.record th[scope=row]{width:9em;text-align:left;background:var(--cream)}
+.record td:first-child,.record th:first-child{width:9em}
+.record .skills{margin:2px 0;padding-left:18px}
+.record .boxes{white-space:nowrap;font-size:1.05rem;letter-spacing:2px;width:8.5em}
+.record .state{white-space:nowrap;width:9.5em}
+.name{font-size:1.05rem;margin:4px 0 12px}
+.scroll{overflow-x:auto;max-width:100%}
+li,p,td,.shows{overflow-wrap:anywhere}/*long*/
+@media print{body{background:#fff;font-size:10.5pt}.record{font-size:8.5pt}.record tr{break-inside:avoid}.top{background:#fff;border:0;padding:0}section{border:0;padding:0;break-inside:auto}.form,table,.plan h2{break-inside:avoid}details.keys{break-before:page}details.keys>*{display:block}}
