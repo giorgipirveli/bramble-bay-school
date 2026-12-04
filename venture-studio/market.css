@@ -1,0 +1,49 @@
+/* Harbor Market uses the Bramble Bay artwork and keeps the club workspace below it. */
+.market-mast{background:#133d3d;color:#fff8e9}
+.market-mast nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.6rem 0}
+.market-mast a{color:#fff4d6;font-size:.92rem;text-decoration:none;font-weight:650;padding:.3rem 0}
+.market-mast a:hover{text-decoration:underline}
+.market-mast span{font:700 1.28rem/1 Georgia,serif}
+.market{background:#f5e9cf;color:#193c3b;border-bottom:2px solid #c4aa7e;padding:1.25rem 0 1.2rem;scroll-margin-top:1rem}
+.market .wrap{width:min(1230px,calc(100% - 42px))}
+.market-heading{display:flex;align-items:end;justify-content:space-between;gap:2rem;margin-bottom:1.1rem}
+.market-heading>div>p,.counter-label{font-weight:750;text-transform:uppercase;letter-spacing:.12em;font-size:.72rem;color:#895031}
+.market-heading h1{font:700 clamp(3rem,5.6vw,5.3rem)/.99 Georgia,"Times New Roman",serif;letter-spacing:-.06em;margin-top:.13rem;color:#173c3b}
+.market-heading>p{max-width:40ch;margin:.3rem 0;font-size:clamp(.95rem,1.65vw,1.15rem);font-weight:550}
+.market-layout{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(16.5rem,.84fr);gap:.85rem;align-items:stretch}
+.stall-frame,.market-console,.market-result{border:1px solid #ae9878;border-radius:16px;overflow:hidden}
+.stall-frame{background:#174342;display:flex;flex-direction:column;position:relative;box-shadow:0 4px 0 #98836b38}
+.market-scene{position:relative;isolation:isolate;width:100%;min-height:222px;flex:1;background:#a8d5d5 url("../art/bramble-bay.jpg") center 44% / cover no-repeat;overflow:hidden}
+.market-scene canvas{position:absolute;inset:0;display:block;width:100%;height:100%}
+.stall-ticket{position:absolute;top:.8rem;right:.8rem;display:inline-flex;align-items:center;padding:.24rem .68rem;background:#fff5d8;color:#383a26;border:1px solid #a58046;border-radius:1.4rem;font-size:.78rem;font-weight:750;box-shadow:0 2px 2px #1e302535}
+.stall-frame figcaption{padding:.72rem .95rem;background:#153d3b;color:#fff7de;min-height:2.75rem;font-weight:650;font-size:1rem}
+.market-console{padding:clamp(.85rem,1.65vw,1.35rem);background:#fffaf0;box-shadow:0 4px 0 #98836b38;display:flex;flex-direction:column;gap:.65rem}
+.market-console h2,.market-result h2,.market-transfer h3{font:700 clamp(1.65rem,2.6vw,2.5rem)/1.05 Georgia,"Times New Roman",serif;letter-spacing:-.04em}
+.market-console .counter-label{margin-bottom:-.35rem}
+.stall-knobs{display:grid;gap:.62rem}
+.stall-knob{display:flex;justify-content:space-between;align-items:center;gap:.45rem;font-weight:700}
+.stall-dial{display:grid;grid-template-columns:2.65rem 2.2rem 2.65rem;align-items:center;text-align:center;background:#e9e3ca;border:1px solid #b5ab8b;border-radius:9px}
+.stall-dial button{min-height:42px;padding:0;border:0;border-radius:8px;font:700 1.4rem/1 system-ui;background:#274e48;color:#fff7da}
+.stall-dial output{font-weight:800;font-size:1.22rem;font-variant-numeric:tabular-nums}
+.stall-knob button:disabled,.market-transfer button:disabled{opacity:.42;filter:none;cursor:default}
+.stall-cost{font-size:.91rem;color:#43524a}
+.open-stall{background:#af4930;color:#fff8ee;border:1px solid #8c3926;min-height:45px;width:100%;box-shadow:0 3px 0 #803b2a}
+.open-stall:hover{background:#963d29;filter:none}
+.open-stall:disabled{background:#d9d3b8;color:#465247;box-shadow:none;border-color:#b5b59a;cursor:default;filter:none}
+.stall-quiet{font-size:.85rem;padding:.3rem .5rem;background:transparent;text-decoration:underline;color:#385646;align-self:center}
+.stall-till{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:auto;padding-top:.55rem;border-top:1px dashed #aca284}
+.stall-till div{padding-left:.4rem;border-left:1px solid #dcd4be}.stall-till div:first-child{padding-left:0;border-left:0}
+.stall-till span{font-size:.72rem;font-weight:650;display:block;color:#4b5e54}
+.stall-till output{font:700 1.55rem/1.1 Georgia,serif;font-variant-numeric:tabular-nums}
+.market-result{display:grid;grid-template-columns:1.15fr 1fr;gap:1.5rem;background:#fff8e8;margin-top:.9rem;padding:1rem 1.2rem}
+.market-result h2,.market-transfer h3{font-size:1.55rem}.market-result p{margin-top:.45rem;line-height:1.4}
+.market-result #market-question{font-weight:700}.market-result #market-comparison{font-size:.91rem}
+.market-transfer{padding-left:1rem;border-left:1px dashed #98876c}.market-transfer>div{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.55rem}
+.market-transfer button{font-size:.87rem;padding:.4rem .65rem;background:#e1eddf;color:#20473d;border:1px solid #a1b4a2;min-height:38px}
+.market-book{background:transparent;border:none;margin:.52rem 0 0}.market-book summary{padding:.42rem 0;width:fit-content;font-size:.89rem;color:#37574a}
+.market-book p{padding:0;max-width:76ch}.market-book ul{display:flex;gap:.35rem 1.5rem;flex-wrap:wrap;margin:.6rem 0 .4rem;padding-left:1.25rem}
+.market button:focus-visible,.market summary:focus-visible,.market-mast a:focus-visible{outline:3px solid #245886;outline-offset:3px}
+@media(min-width:1050px){.market-scene{min-height:320px}}
+@media(max-width:790px){.market .wrap{width:calc(100% - 28px)}.market-layout{grid-template-columns:minmax(0,1.35fr) minmax(15.2rem,1fr)}.market-heading{align-items:center;gap:1rem}.market-heading>p{max-width:30ch}.stall-knob{font-size:.9rem}.stall-dial{grid-template-columns:2.4rem 1.9rem 2.4rem}.market-result{grid-template-columns:1fr}.market-transfer{border-left:0;border-top:1px dashed #98876c;padding:.75rem 0 0}}
+@media(max-width:600px){.market{padding:.75rem 0 .6rem}.market-mast nav{gap:.4rem}.market-mast span{display:none}.market-heading{display:block;margin-bottom:.65rem}.market-heading h1{font-size:2.9rem}.market-heading>p{font-size:.91rem;line-height:1.35;max-width:50ch;margin:.35rem 0}.market-layout{grid-template-columns:1fr;gap:.55rem}.market-scene{min-height:0;aspect-ratio:2.28}.stall-ticket{font-size:.65rem;top:.4rem;right:.4rem;padding:.12rem .4rem}.stall-frame figcaption{font-size:.84rem;padding:.45rem .65rem;min-height:1.85rem}.market-console{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:.4rem .7rem;padding:.7rem}.market-console .counter-label{display:none}.market-console h2{grid-column:1/-1;font-size:1.36rem}.stall-knobs{display:grid;grid-template-columns:1fr 1fr;grid-column:1/-1;gap:.55rem}.stall-knob{display:block}.stall-knob>span{font-size:.77rem}.stall-dial{grid-template-columns:2.45rem 1fr 2.45rem}.stall-dial button{min-height:40px}.stall-cost{font-size:.76rem;line-height:1.3;align-self:center}.open-stall{font-size:.86rem;padding:.35rem .45rem;min-height:40px}.stall-till,.stall-quiet{grid-column:1/-1}.stall-till{padding-top:.35rem}.stall-till div{display:flex;align-items:center;gap:.35rem}.stall-till span{line-height:1.15}.stall-till output{font-size:1.15rem}.market-result{padding:.8rem;gap:.6rem}}
+@media print{.market{padding:.5rem;background:white}.market-layout{display:none}.market-mast,.market-book{display:none}.market-result{border:1px solid #bbb}}

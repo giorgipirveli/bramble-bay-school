@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An interactive Future School venture for learners aged 10–11.">
+  <title>Venture Studio · Future School</title>
+  <link rel="stylesheet" href="studio.css">
+  <link rel="stylesheet" href="market.css">
+  <script src="studio.js" defer></script>
+  <script src="market.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#market">Skip to the market stall</a>
+  <header class="market-mast"><nav class="wrap" aria-label="Studio navigation"><a href="../index.html">← Bramble Bay</a><span>Venture Studio</span><a href="#mission">Maker club challenges ↓</a></nav></header>
+  <section id="market" class="market" aria-labelledby="market-title">
+    <div class="market-inner wrap">
+      <header class="market-heading"><div><p>Harbor Market · Ages 10–11</p><h1 id="market-title">The kite stall</h1></div><p>Four islanders are on their way. Pack kite kits and set a price that keeps your stall in business.</p></header>
+      <div class="market-layout">
+        <figure class="stall-frame"><div class="market-scene"><canvas id="market-scene" width="900" height="490" aria-hidden="true"></canvas><span class="stall-ticket" id="stall-ticket">Market day 1</span></div>
+          <figcaption id="market-speech" role="status">Tap a customer to hear their order, or tap the kits to pack one more.</figcaption></figure>
+        <section class="market-console" aria-labelledby="counter-title"><p class="counter-label">Your counter</p><h2 id="counter-title">Stock the stall</h2>
+          <div class="stall-knobs">
+            <div class="stall-knob"><span id="label-stock">Kits to make</span><div class="stall-dial" role="group" aria-labelledby="label-stock"><button type="button" data-adjust="stock" data-delta="-1" aria-label="Make one fewer kite kit">−</button><output id="market-stock" aria-live="polite">4</output><button type="button" data-adjust="stock" data-delta="1" aria-label="Make one more kite kit">+</button></div></div>
+            <div class="stall-knob"><span id="label-price">Coins per kit</span><div class="stall-dial" role="group" aria-labelledby="label-price"><button type="button" data-adjust="price" data-delta="-1" aria-label="Lower the price by one coin">−</button><output id="market-price" aria-live="polite">3</output><button type="button" data-adjust="price" data-delta="1" aria-label="Raise the price by one coin">+</button></div></div>
+          </div>
+          <p class="stall-cost" id="market-cost">2 coins to open + 4 kits at 1 coin = 6 coins in costs.</p>
+          <button id="market-open" type="button" class="open-stall">Open the stall <span aria-hidden="true">→</span></button>
+          <button id="market-skip" type="button" class="stall-quiet" hidden>Show the whole market day</button>
+          <div class="stall-till" aria-label="Live market tally"><div><span>Kits sold</span><output id="market-sold">0</output></div><div><span>Sales</span><output id="market-sales">0</output></div><div><span id="market-net-title">Net coins</span><output id="market-net">—</output></div></div>
+        </section>
+      </div>
+      <section class="market-result" id="market-result" aria-labelledby="market-receipt-title" hidden>
+        <div class="market-receipt"><h2 id="market-receipt-title" tabindex="-1">Market receipt</h2><p id="market-receipt"></p><details><summary>Read the four transactions</summary><ol id="market-transactions"></ol></details><p id="market-question"></p><p id="market-comparison"></p></div>
+        <div class="market-transfer" id="market-transfer"><h3>One more customer</h3><p id="market-extra"></p><div role="group" aria-label="Predict the next sale"><button type="button" data-extra="sold">Sell one</button><button type="button" data-extra="price">Too expensive</button><button type="button" data-extra="stock">Sold out</button></div><p id="market-extra-reply" role="status"></p></div>
+      </section>
+      <details class="market-book"><summary>See the customers’ orders</summary><p>Each customer will buy up to the quantity shown if your price fits their per-kit limit. They arrive in this order on every replay.</p><ul id="market-orders"><li>Pip wants 2 kits at up to 3 coins each.</li><li>Sol wants 1 at up to 5.</li><li>Jo wants 2 at up to 4.</li><li>Nia wants 1 at up to 2.</li></ul></details>
+      <noscript><p>To play on paper, choose 1–7 kits and a price of 2–5 coins. Pay two coins to open and one per kit. Use the customer order list, then subtract costs from sales.</p></noscript>
+    </div>
+  </section>
+  <main class="wrap" id="mission">
+    <div class="mission-head"><div><p class="kicker">Four challenges</p><h2>From idea to launch</h2></div>
+      <div class="progress-box"><label for="progress">Challenges complete <span id="progress-count">0 / 4</span></label><progress id="progress" max="4" value="0">0 out of 4</progress></div>
+    </div>
+    <nav class="stages" aria-label="Venture challenges">
+      <button type="button" data-stage="evidence" aria-controls="evidence" aria-current="step"><span>01</span>Find the need</button>
+      <button type="button" data-stage="budget" aria-controls="budget"><span>02</span>Build a budget</button>
+      <button type="button" data-stage="shock" aria-controls="shock"><span>03</span>Catch the glitch</button>
+      <button type="button" data-stage="launch" aria-controls="launch"><span>04</span>Defend the launch</button>
+    </nav>
+    <noscript><p>Turn on JavaScript to use the games and budget lab. You can still read the scenario and try its questions on paper.</p></noscript>
+    <section class="stage" id="evidence" aria-labelledby="evidence-title">
+      <header class="stage-head"><p class="kicker">Find the need</p><h3 id="evidence-title" tabindex="-1">Play the evidence detective</h3><p>The school maker club thinks new members need a bigger calendar. Inspect each clue and decide what a small first product should do.</p></header>
+      <div class="clues">
+        <details><summary><span class="chip">Member poll</span> What did beginners ask for?</summary><p>Eight of twelve beginners asked for instructions showing what to do first. Three wanted more events. One asked for a colorful calendar.</p></details>
+        <details><summary><span class="chip">Observation</span> What happened in a trial?</summary><p>Five new members opened the activity page. Three stopped before starting. Two looked for a sample picture before completing an activity.</p></details>
+        <details><summary><span class="chip">Opinion</span> What did an organiser say?</summary><p>“I think a bright calendar would look amazing.” The organiser did not see the trial.</p></details>
+      </div>
+      <form class="quiz" id="need-form">
+        <fieldset><legend>Which product would you prototype first?</legend>
+          <label><input type="radio" name="need" value="calendar" required> A larger calendar with extra events</label>
+          <label><input type="radio" name="need" value="card" required> A first-step card with one example</label>
+          <label><input type="radio" name="need" value="survey" required> A poster saying the club is easy to join</label>
+        </fieldset>
+        <button type="submit">Check my decision</button>
+        <p class="feedback" id="need-feedback" role="status"></p>
+      </form>
+      <details class="story"><summary>Read the case · A plan that changed</summary>
+        <p>Tala was in charge of the maker club’s new project. The club had a calendar with drawings of every activity. It looked excellent, and Tala had already made a sketch for a bigger one. She wanted the layout to make people curious about what they could build.</p>
+        <p>The team asked twelve beginners what would make it easier to begin. Eight asked for instructions that showed their first move. Only one asked for a more colorful calendar. Tala put her first sketch down for a moment. She wondered whether the poll told them what beginners actually did when they were alone on the activity page.</p>
+        <p>For the next rehearsal the club asked five newcomers to open one activity. Three left before starting. The two who finished had both looked for a sample. The team had seen something the poll had not measured. Finding a first step could affect whether someone actually tried an activity.</p>
+        <p>Tala wrote “one clear example, one action, one try” at the top of a new card. Another student suggested asking the next users to find the first step without the team talking them through it. The maker club still liked the calendar. It already had one. The new card would give the team a way to see whether an idea mattered in use.</p>
+        <p><strong>Discuss.</strong> What did the poll tell Tala? What could only be seen in the trial? Write a two-sentence recommendation with one count from each source.</p>
+      </details>
+    </section>
+    <section class="stage" id="budget" aria-labelledby="budget-title">
+      <header class="stage-head"><p class="kicker">Build a budget</p><h3 id="budget-title" tabindex="-1">Run the maker shop</h3><p>You have 50.00 and must keep 4.00 in reserve. Setup costs 12.50 and each card costs 1.75 to produce. Expect 14 orders at a price of 3.25 or 10 at 4.25. These are forecasts for a classroom simulation.</p></header>
+      <div class="lab-grid">
+        <form id="budget-form" class="lab">
+          <label for="quantity">Cards produced <output id="quantity-label" for="quantity">18</output></label>
+          <input id="quantity" type="range" min="8" max="22" value="18">
+          <label for="price">Price per card</label>
+          <select id="price"><option value="325">3.25 · forecast 14 orders</option><option value="425">4.25 · forecast 10 orders</option></select>
+          <p>Try to fill every projected order, spend 46.00 or less, and have money left after costs.</p>
+          <button type="submit">Test this plan</button><p id="budget-feedback" class="feedback" role="status"></p>
+        </form>
+        <div class="ledger" aria-label="Live balance chart">
+          <div><span>Batch cost</span><output id="cost">44.00</output></div><div class="bar"><span id="cost-bar"></span></div>
+          <div><span>Projected sales</span><output id="sales">45.50</output></div><div class="bar sales"><span id="sales-bar"></span></div>
+          <div class="balance"><span id="balance-label">Left after costs</span><output id="balance">1.50</output></div>
+          <p id="orders">14 of 14 projected orders can be filled.</p>
+        </div>
+      </div>
+      <details class="story"><summary>Show the maths</summary><p>Batch cost = 12.50 + (number printed × 1.75). Sales = paid orders filled × price. Compare sales with all the costs. When you print 18 and sell 14 at 3.25, four cards are left over and all 18 still cost money.</p></details>
+    </section>
+    <section class="stage" id="shock" aria-labelledby="shock-title">
+      <header class="stage-head"><p class="kicker">Catch the glitch</p><h3 id="shock-title" tabindex="-1">The quote just changed</h3><p>A new quote makes 12 cards cost 2.25 each to produce, plus the same 12.50 setup. A generated suggestion offers a quick answer. Check it before the team acts.</p></header>
+      <div class="signal"><span class="chip">Generated draft</span><blockquote>“Twelve cards now cost 22.00 to print. Every one of the fourteen people we expected will pay the higher price. Raise it immediately.”</blockquote></div>
+      <form class="quiz" id="audit-form">
+        <fieldset><legend>Repair the numbers and identify the untested claim.</legend>
+          <label for="print-cost">Printing cost for 12 cards, without setup</label>
+          <input type="number" id="print-cost" inputmode="decimal" min="0" max="100" step=".01" required placeholder="0.00">
+          <label for="check-claim">Which statement needs new evidence?</label>
+          <select id="check-claim" required><option value="">Choose one</option><option value="units">We plan to print twelve cards.</option><option value="demand">All fourteen people will pay the higher price.</option><option value="quote">The quote is 2.25 per card.</option></select>
+        </fieldset>
+        <button type="submit">Audit the draft</button><p id="audit-feedback" class="feedback" role="status"></p>
+      </form>
+      <details class="story"><summary>Try it with your team</summary><p>Write a supported recommendation. Ask a school-approved user group a neutral price question or compare two simulated demand results. Record one uncertainty the team must carry into its forecast.</p></details>
+    </section>
+    <section class="stage" id="launch" aria-labelledby="launch-title">
+      <header class="stage-head"><p class="kicker">Defend the launch</p><h3 id="launch-title" tabindex="-1">The first results are in</h3><p>The club simulated selling cards at 3.25. Look at what people did and decide which experiment comes next.</p></header>
+      <div class="launch-data" aria-label="Launch results">
+        <div><strong>14</strong><span>forecast paid orders</span></div><div><strong>10</strong><span>observed paid orders</span></div><div><strong>4</strong><span>users asked for a clearer picture</span></div>
+      </div>
+      <form class="quiz" id="launch-form">
+        <fieldset><legend>Choose a statement your user report could support.</legend>
+          <label><input type="radio" name="result" required value="exact"> The result matched the forecast.</label>
+          <label><input type="radio" name="result" required value="proof"> The picture caused all four missing orders.</label>
+          <label><input type="radio" name="result" required value="gap"> Orders were four below forecast. Some users asked for a clearer picture.</label>
+        </fieldset>
+        <label for="next-test">Design your next test</label>
+        <textarea id="next-test" rows="3" maxlength="500" required placeholder="We would change … and measure …"></textarea>
+        <button type="submit">Record my launch decision</button><p id="launch-feedback" class="feedback" role="status"></p>
+      </form>
+    </section>
+    <section id="notebook" class="notebook" aria-labelledby="notebook-title">
+      <div><p class="kicker">Your project</p><h2 id="notebook-title">Keep an evidence notebook</h2><p>Use this space for your own venture. Write anonymously. Your browser saves these notes on this device, and you can download a copy to share in class.</p></div>
+      <div class="note-fields"><label for="notebook-need">Need and evidence</label><textarea id="notebook-need" data-note="need" rows="3" maxlength="1200" placeholder="Who needs what? What have you observed?"></textarea>
+      <label for="notebook-test">A prototype, budget or test</label><textarea id="notebook-test" data-note="test" rows="3" maxlength="1200" placeholder="What will you try? How will you measure it?"></textarea>
+      <label for="notebook-result">What happened and what changes</label><textarea id="notebook-result" data-note="result" rows="3" maxlength="1200" placeholder="What did you learn? What decision changed?"></textarea>
+      <button type="button" id="download">Download my notebook</button><p id="storage-status" class="feedback" role="status"></p></div>
+    </section>
+  </main>
+  <footer class="wrap"><a href="../founding-level-ages-10-11.html">Explore the founding-year curriculum</a><span>Future School · First Venture</span></footer>
+</body>
+</html>
