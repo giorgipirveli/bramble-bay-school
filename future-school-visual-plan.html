@@ -1,0 +1,861 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="The full ages 5–18 program and launch plan for an independent online school for young creators, inventors, and leaders.">
+  <title>Future School | Full School Program</title>
+  <style>
+    :root {
+      --paper: #f7f6ed;
+      --white: #fffef7;
+      --ink: #17251f;
+      --soft: #4f6157;
+      --line: #d4dbcc;
+      --forest: #142820;
+      --panel: #233e32;
+      --lime: #dcff7d;
+      --mint: #e3efda;
+      --rose: #f5e4d9;
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: "Segoe UI", system-ui, sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.55 var(--sans); }
+    h1, h2, h3, p, ol, ul, dl, dd, figure { margin: 0; }
+    button { font: inherit; }
+    a { color: inherit; }
+    :focus-visible { outline: 3px solid #376d52; outline-offset: 5px; }
+    .dark :focus-visible { outline-color: var(--lime); }
+    [id] { scroll-margin-top: 1.5rem; }
+    .wrap { width: min(1220px, calc(100% - 96px)); margin-inline: auto; }
+    .skip { position: absolute; z-index: 2; top: .7rem; left: 1rem; padding: .65rem 1rem; background: var(--white); transform: translateY(-160%); }
+    .skip:focus { transform: none; }
+    .masthead { border-bottom: 1px solid var(--line); }
+    .masthead .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 74px; gap: 1rem; }
+    .brand { display: inline-flex; gap: .7rem; align-items: center; text-decoration: none; font-size: 1.08rem; font-weight: 750; white-space: nowrap; }
+    .brand-mark { width: 29px; height: 29px; border-radius: 50%; display: grid; place-items: center; background: var(--forest); color: var(--lime); }
+    .brand-mark::before { content: "✳"; font-size: 19px; line-height: 1; }
+    .masthead nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: .45rem 1.7rem; }
+    .masthead nav a { color: var(--soft); font-size: .9rem; font-weight: 650; text-decoration: none; }
+    .masthead nav a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: .27em; }
+    .hero { display: grid; grid-template-columns: 1.03fr 1fr; align-items: center; gap: clamp(2rem, 6vw, 5.5rem); padding-block: 4.5rem 3.6rem; }
+    .eyebrow { display: block; margin-bottom: 1rem; color: var(--soft); font-size: .72rem; font-weight: 750; letter-spacing: .14em; text-transform: uppercase; }
+    h1, h2 { font-family: var(--serif); font-weight: 400; letter-spacing: -.055em; }
+    h1 { max-width: 9em; font-size: clamp(3.35rem, 6.25vw, 6.35rem); line-height: .97; }
+    h1 em { color: #325e43; }
+    .hero-copy { max-width: 36ch; margin-top: 1.45rem; color: var(--soft); font-size: clamp(1.03rem, 1.65vw, 1.22rem); }
+    .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 1.1rem; margin-top: 1.9rem; }
+    .button { display: inline-flex; justify-content: center; align-items: center; gap: .65rem; min-height: 46px; padding: .64rem 1.05rem; border: 1px solid var(--forest); border-radius: 5px; background: var(--forest); color: var(--lime); font-size: .88rem; font-weight: 700; text-decoration: none; cursor: pointer; }
+    .button:hover { background: #284536; }
+    .plain-link { font-size: .9rem; font-weight: 700; text-decoration-thickness: 1px; text-underline-offset: .25em; }
+    .plain-link:hover { color: #407051; }
+    .dark { background: var(--forest); color: var(--white); }
+    .board { position: relative; isolation: isolate; border-radius: 12px; overflow: hidden; padding: clamp(1.25rem, 3.6vw, 2.6rem); box-shadow: 0 14px 30px #14282019; }
+    .board::before { position: absolute; z-index: -1; inset: 0; content: ""; background-image: linear-gradient(#b6e2ae11 1px, transparent 1px), linear-gradient(90deg, #b6e2ae11 1px, transparent 1px); background-size: 24px 24px; mask-image: linear-gradient(to bottom, #000, transparent 96%); }
+    .board .eyebrow { color: var(--lime); }
+    .board h2 { font: 400 clamp(1.9rem, 3.3vw, 3rem)/1.02 var(--serif); letter-spacing: -.04em; max-width: 16ch; }
+    .cycle { list-style: none; padding: 0; margin-top: 1.75rem; }
+    .cycle li { position: relative; display: grid; grid-template-columns: 5.25rem 1fr; gap: .9rem; align-items: baseline; padding: .58rem .65rem .58rem 1.48rem; border-top: 1px solid #acccb83d; }
+    .cycle li::before { position: absolute; top: 1.05rem; left: .12rem; width: .46rem; height: .46rem; border-radius: 50%; background: var(--lime); content: ""; }
+    .cycle li:last-child { border-bottom: 1px solid #acccb83d; }
+    .cycle strong { color: var(--lime); font-size: .88rem; }
+    .cycle span { color: #e1ecdf; font-size: .87rem; }
+    .board figcaption { margin-top: 1.25rem; font-size: .8rem; color: #cbddcf; }
+    .facts { display: grid; grid-template-columns: repeat(4, 1fr); border-block: 1px solid var(--line); padding-block: 1.25rem; }
+    .facts > div { padding: 0 1.25rem; border-left: 1px solid var(--line); }
+    .facts > div:first-child { padding-left: 0; border: 0; }
+    .facts dt { font-family: var(--serif); font-size: clamp(1.7rem, 3.25vw, 2.7rem); line-height: 1.12; letter-spacing: -.04em; }
+    .facts dd { margin-top: .2rem; color: var(--soft); font-size: .82rem; }
+    .section { padding-block: clamp(3.2rem, 7vw, 6.45rem); }
+    .section-header { display: grid; grid-template-columns: 1.05fr .8fr; align-items: end; gap: 1rem 2.25rem; margin-bottom: 2rem; }
+    h2 { font-size: clamp(2.45rem, 5vw, 4.75rem); line-height: 1.01; }
+    .section-header p, .intro { color: var(--soft); max-width: 48ch; }
+    .roles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .8rem; }
+    .role { min-height: 172px; padding: 1.35rem; background: var(--mint); border: 1px solid #cedbc6; border-radius: 8px; }
+    .role:nth-child(2n) { background: var(--white); border-color: var(--line); }
+    .role h3 { margin-bottom: .5rem; font-family: var(--serif); font-weight: 400; font-size: 1.65rem; line-height: 1.12; letter-spacing: -.04em; }
+    .role p { color: var(--soft); font-size: .94rem; }
+    .year { border-block: 1px solid var(--line); background: var(--white); }
+    .term-tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: .6rem; margin-bottom: .9rem; }
+    .term-tabs[hidden], .term[hidden] { display: none; }
+    .term-tabs button { display: flex; flex-direction: column; align-items: flex-start; gap: .08rem; min-height: 69px; padding: .7rem .95rem; text-align: left; background: transparent; color: var(--ink); border: 1px solid var(--line); border-radius: 7px; cursor: pointer; }
+    .term-tabs button[aria-selected="true"] { background: var(--lime); border-color: #809b49; }
+    .term-tabs button:hover:not([aria-selected="true"]) { background: var(--mint); }
+    .term-tabs small { color: #475849; font-size: .73rem; font-weight: 700; }
+    .term-tabs strong { font-size: .98rem; line-height: 1.25; }
+    .term { display: grid; grid-template-columns: 1.13fr 1fr; overflow: hidden; border: 1px solid var(--line); border-radius: 10px; }
+    .term + .term { margin-top: .95rem; }
+    .term[hidden] + .term { margin-top: 0; }
+    .term-copy { padding: clamp(1.35rem, 3.5vw, 2.6rem); }
+    .term-copy h3 { margin-bottom: .75rem; font: 400 clamp(1.8rem, 3.4vw, 3rem)/1.04 var(--serif); letter-spacing: -.045em; }
+    .term-copy > p { max-width: 53ch; color: var(--soft); }
+    .term-copy dl { display: grid; gap: .8rem; margin-top: 1.2rem; }
+    .term-copy dt { font-size: .84rem; font-weight: 750; }
+    .term-copy dd { color: var(--soft); font-size: .9rem; }
+    .mission-board { display: grid; align-content: center; gap: .75rem; padding: clamp(1.35rem, 3.5vw, 2.6rem); background: var(--mint); border-left: 1px solid var(--line); }
+    .mission-board.shop { background: var(--rose); }
+    .mission-board.robot { background: #e4ebdd; }
+    .mission-board figcaption { color: var(--soft); font-size: .73rem; font-weight: 750; letter-spacing: .09em; text-transform: uppercase; }
+    .example-line { display: flex; justify-content: space-between; align-items: baseline; gap: .65rem; padding: .58rem .73rem; background: #fffef7bb; border: 1px solid #344d322a; border-radius: 5px; font-size: .86rem; }
+    .example-line b { text-align: right; }
+    .example-line.result { background: var(--forest); color: var(--lime); }
+    .foundations { margin-top: 1.05rem; }
+    details { border: 1px solid var(--line); border-radius: 8px; background: var(--white); }
+    summary { padding: .9rem 1rem; cursor: pointer; font-weight: 700; }
+    summary:hover { color: #376d52; }
+    .detail-content { padding: 0 1rem 1rem; color: var(--soft); }
+    .detail-content ul { padding-left: 1.15rem; }
+    .detail-content li + li { margin-top: .32rem; }
+    .day { display: grid; grid-template-columns: .85fr 1.15fr; gap: 2.25rem 4rem; align-items: start; }
+    .day .intro { margin-top: .95rem; }
+    .day-sequence { list-style: none; padding: 0; border-top: 1px solid var(--line); }
+    .day-sequence li { display: grid; grid-template-columns: minmax(7.7rem, .67fr) 1fr; gap: .55rem 1rem; padding: .77rem 0; align-items: baseline; border-bottom: 1px solid var(--line); }
+    .day-sequence strong { font-size: .92rem; }
+    .day-sequence span { color: var(--soft); font-size: .91rem; }
+    .evidence .section-header p, .evidence .eyebrow { color: #d7e5d8; }
+    .evidence-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: .8rem; }
+    .evidence-grid article { padding: 1.3rem; background: var(--panel); border: 1px solid #a8c7a73b; border-radius: 8px; }
+    .evidence-grid h3 { font-size: 1.04rem; color: var(--lime); }
+    .evidence-grid p { margin-top: .45rem; color: #e1ecdf; font-size: .9rem; }
+    .progression { margin-top: 1.12rem; border-top: 1px solid #a8c7a75e; padding-top: .95rem; color: #e1ecdf; font-size: .89rem; }
+    .progression strong { color: var(--lime); }
+    .program { border-bottom: 1px solid var(--line); }
+    .stage-nav { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .75rem; }
+    .stage-nav a { display: block; padding: 1.05rem 1.15rem; border-top: 4px solid #5d896a; background: var(--white); text-decoration: none; }
+    .stage-nav a:hover { background: var(--mint); }
+    .stage-nav a:nth-child(2) { border-color: #6e8d31; background: #eef4d9; }
+    .stage-nav .eyebrow { margin-bottom: .5rem; letter-spacing: .09em; }
+    .stage-nav .age-range { white-space: nowrap; }
+    .stage-nav strong { font: 400 1.45rem/1.08 var(--serif); letter-spacing: -.035em; }
+    .stage { display: grid; grid-template-columns: minmax(0, .58fr) minmax(0, 1.42fr); gap: 1rem 2.35rem; align-items: start; margin-top: 2.4rem; padding-top: 2rem; border-top: 1px solid var(--line); }
+    .stage h3 { font: 400 clamp(1.75rem, 3vw, 2.55rem)/1.06 var(--serif); letter-spacing: -.045em; }
+    .stage-header p { margin-top: .65rem; color: var(--soft); font-size: .91rem; }
+    .stage-header .eyebrow { margin-bottom: .6rem; }
+    .stage-levels { display: grid; gap: .55rem; }
+    .level { background: var(--white); }
+    .level[open] { border-color: #a9bb9e; }
+    .level summary { display: grid; grid-template-columns: 6.25rem minmax(0, 1fr) auto; align-items: baseline; gap: .3rem .7rem; list-style: none; }
+    .level summary::-webkit-details-marker { display: none; }
+    .level summary::after { content: '+'; font-size: 1.1rem; line-height: 1; color: #486b52; }
+    .level[open] summary::after { content: '−'; }
+    .level[open] summary { border-bottom: 1px solid var(--line); }
+    .level-age { color: #425f4c; font-size: .8rem; white-space: nowrap; }
+    .level-title { font-size: 1rem; }
+    .founding-note { display: inline-block; margin-inline-start: .35rem; padding: .12rem .48rem; border-radius: 3px; background: var(--lime); color: var(--ink); font-size: .7rem; white-space: nowrap; vertical-align: .12em; }
+    .level-content { display: grid; grid-template-columns: minmax(0, 1.27fr) minmax(0, .73fr); gap: 1rem; padding: 1rem; }
+    .level-strands { display: grid; gap: .55rem; }
+    .level-strands dt, .level-projects h4 { margin: 0; font-size: .8rem; font-weight: 750; }
+    .level-strands dd, .level-projects li, .level-projects p { color: var(--soft); font-size: .84rem; }
+    .level-projects { align-self: start; padding: .85rem; background: var(--mint); border-radius: 6px; }
+    .level-projects ol { display: grid; gap: .25rem; padding-left: 1.15rem; margin: .28rem 0 .75rem; }
+    .level-projects p { margin-top: .25rem; }
+    .graduation { margin-top: 2.1rem; padding: 1.25rem; border: 1px solid #b7c8ab; border-radius: 8px; background: var(--mint); }
+    .graduation h3 { font: 400 1.75rem/1.12 var(--serif); letter-spacing: -.04em; }
+    .graduation p { max-width: 80ch; margin-top: .45rem; color: var(--soft); }
+    .launch-grid { display: grid; grid-template-columns: 1.12fr .88fr; gap: 1.5rem 2.5rem; align-items: start; }
+    .launch-steps { list-style: none; counter-reset: steps; padding: 0; }
+    .launch-steps li { display: grid; grid-template-columns: 2rem 1fr; gap: .7rem; padding-block: .8rem; border-top: 1px solid var(--line); }
+    .launch-steps li::before { counter-increment: steps; content: counter(steps); display: grid; place-items: center; width: 1.65rem; height: 1.65rem; border-radius: 50%; background: var(--mint); color: var(--ink); font-size: .78rem; font-weight: 750; }
+    .launch-steps strong { display: block; font-size: .98rem; }
+    .launch-steps p { color: var(--soft); font-size: .91rem; }
+    .team { padding: 1.25rem; border: 1px solid #bbceb5; border-radius: 8px; background: var(--mint); }
+    .team h3 { font: 400 1.7rem/1.08 var(--serif); letter-spacing: -.035em; }
+    .team dl { display: grid; gap: .72rem; margin-top: 1rem; }
+    .team dt { font-size: .85rem; font-weight: 750; }
+    .team dd { color: var(--soft); font-size: .88rem; }
+    .open-decisions { margin-top: .8rem; }
+    footer { border-top: 1px solid var(--line); }
+    footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .65rem 1rem; min-height: 72px; padding-block: .75rem; }
+    footer p { color: var(--soft); font-size: .82rem; }
+    .print { background: transparent; color: var(--ink); min-height: 38px; padding: .34rem .75rem; }
+    .print:hover { background: var(--mint); }
+    .print[hidden] { display: none; }
+    @media (max-width: 940px) {
+      .wrap { width: calc(100% - 64px); }
+      .hero { gap: 2rem; }
+      .roles { grid-template-columns: repeat(2, 1fr); }
+      .role { min-height: 0; }
+      .day { gap: 2rem; }
+      .stage { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 700px) {
+      .wrap { width: calc(100% - 36px); }
+      .masthead .wrap { align-items: flex-start; flex-direction: column; padding-block: .8rem; gap: .6rem; }
+      .masthead nav { justify-content: flex-start; gap: .35rem 1rem; }
+      .masthead nav a { font-size: .83rem; }
+      .hero, .section-header, .term, .day, .launch-grid { grid-template-columns: 1fr; }
+      .hero { padding-block: 2.6rem 2rem; }
+      .hero-copy { margin-top: 1rem; }
+      .section-header { gap: .7rem; margin-bottom: 1.3rem; }
+      .mission-board { border-left: 0; border-top: 1px solid var(--line); }
+      .facts { grid-template-columns: repeat(2, 1fr); gap: .95rem 0; }
+      .facts > div:nth-child(3) { border: 0; padding-left: 0; }
+      .evidence-grid, .level-content { grid-template-columns: 1fr; }
+      .stage-nav { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem; }
+      .stage-nav a { padding: .85rem; }
+    }
+    @media (max-width: 400px) {
+      h1 { font-size: 2.95rem; }
+      .roles { grid-template-columns: 1fr; }
+      .term-tabs { gap: .35rem; }
+      .term-tabs button { padding-inline: .48rem; }
+      .term-tabs strong { font-size: .84rem; }
+      .cycle li { grid-template-columns: 4rem 1fr; gap: .6rem; }
+      .day-sequence li { grid-template-columns: 1fr; }
+      .level summary { grid-template-columns: max-content minmax(0, 1fr) auto; padding-inline: .7rem; gap: .45rem; }
+      .level-title { font-size: .91rem; }
+      .founding-note { margin-inline-start: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    @media print {
+      body, .year, .dark, .role, .evidence-grid article, .team, .mission-board, .mission-board.shop, .mission-board.robot, .stage-nav a, .level-projects, .graduation { background: white; color: black; }
+      .wrap { width: 100%; }
+      .masthead nav, .actions, .skip, .term-tabs, .print { display: none !important; }
+      .hero, .section { padding-block: 1.2rem; }
+      h1 { font-size: 38pt; }
+      h2 { font-size: 27pt; }
+      .dark .eyebrow, .dark p, .dark strong, .cycle span, .board figcaption, .evidence .section-header p, .progression { color: black; }
+      .term[hidden] { display: grid; }
+      .term { margin-top: .6rem !important; }
+      .term, .role, .evidence-grid article, .stage-nav a, .level, .launch-steps li { break-inside: avoid; }
+      .stage { grid-template-columns: 1fr; margin-top: 1.2rem; padding-top: 1rem; }
+      .stage-header { break-after: avoid; }
+      .level summary::after { display: none; }
+      details:not([open]) > .detail-content { display: block !important; }
+      .board { box-shadow: none; border: 1px solid #c7c7c7; }
+      .example-line.result { background: #eee; color: black; }
+    }
+  </style>
+<style>.bay-entry{position:relative;margin:0;overflow:hidden;border-radius:12px;background:#153c42}.bay-entry img{display:block;width:100%;height:clamp(270px,35vw,480px);object-fit:cover}.bay-entry span{position:absolute;bottom:14px;left:14px;background:#15353c;color:#fff1cd;padding:10px 16px;border:1px solid #e8c790;font-weight:700}</style></head>
+<body>
+  <a class="skip" href="#content">Skip to the plan</a>
+  <header class="masthead" id="top">
+    <div class="wrap">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Future School</a>
+      <nav aria-label="Plan sections">
+        <a href="index.html">Enter Bramble Bay</a>
+        <a href="#program">Full program</a>
+        <a href="#year">Founding year</a>
+        <a href="#evidence">Progress</a>
+        <a href="#launch">Launch</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="wrap hero" aria-labelledby="vision">
+      <div>
+        <p class="eyebrow">Independent · Full-time · Fully online</p>
+        <h1 id="vision">A school for <em>creators</em> and leaders.</h1>
+        <p class="hero-copy">Children can start each of the thirteen school years independently. A mission supplies the problem, materials, a way to test a decision and a next step. The optional cohort design adds live conversation, clients and teacher review.</p>
+        <div class="actions">
+          <a class="button" href="play/robot-yard.html#week-29">Take control of Rover</a>
+          <a class="plain-link" href="play/school.html">Choose your year and play a mission</a>
+        </div>
+      </div>
+      <figure class="bay-entry"><a href="play/robot-yard.html#week-29"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/robot-yard-still.jpg"><img src="art/robot-yard-demo.gif" alt="Actual gameplay. Rover visits two workbenches and reads their sensors after its program is repaired." style="object-fit:contain;height:auto;min-height:0"></picture></a><figcaption style="padding:10px 15px;color:#fff3d7">Rover reads 47. Its program sends 55. Which instruction changed the reading?</figcaption></figure>
+    </section>
+
+    <dl class="wrap facts" aria-label="Founding cohort planning assumptions">
+      <div><dt>10–11</dt><dd>Founding age band</dd></div>
+      <div><dt>34 weeks</dt><dd>Proposed academic year</dd></div>
+      <div><dt>Up to 24</dt><dd>Founding learners</dd></div>
+      <div><dt>Up to 12</dt><dd>Learners per optional seminar</dd></div>
+    </dl>
+
+    <section class="section wrap" id="model" aria-labelledby="model-title">
+      <div class="section-header">
+        <h2 id="model-title">Choose a role and test a decision</h2>
+        <p>Learners choose what to investigate and build within a defined challenge. A solo learner can work from a fictional commission, make a decision, and check the consequence. A crew can rotate responsibilities when learners choose to work together.</p>
+      </div>
+      <div class="roles">
+        <article class="role"><h3>Founder</h3><p>Find a real need, manage a budget, and explain how the work creates value and who benefits.</p></article>
+        <article class="role"><h3>Inventor</h3><p>Sketch, build, program, and improve a prototype after seeing it fail.</p></article>
+        <article class="role"><h3>Investigator</h3><p>Read closely, test a claim, and check a source or an AI answer against evidence.</p></article>
+        <article class="role"><h3>Team lead</h3><p>Bring quieter voices into the discussion, resolve a disagreement, and report how the team’s decision affected the result.</p></article>
+      </div>
+    </section>
+
+    <section class="section year" id="year" aria-labelledby="year-title">
+      <div class="wrap">
+        <div class="section-header">
+          <h2 id="year-title">The first year</h2>
+          <p>At ten, a child can make a council allocation, redesign a product for a visitor and repair a robot program. Each of the 34 weeks has a playable mission and five school days. Three exhibitions bring the work together for an audience. <a href="play/year.html">Open the crew logbook</a> · <a href="curriculum/crew-timetable.html">See a full school day</a> · <a href="founding-level-ages-10-11.html">Read the teaching outline</a>.</p>
+        </div>
+
+        <div class="term-tabs" role="tablist" aria-label="First-year terms" hidden>
+          <button id="tab-budget" type="button" role="tab" aria-controls="term-budget"><small>Term 1</small><strong>Manage a budget</strong></button>
+          <button id="tab-shop" type="button" role="tab" aria-controls="term-shop"><small>Term 2</small><strong>Launch a venture</strong></button>
+          <button id="tab-robot" type="button" role="tab" aria-controls="term-robot"><small>Term 3</small><strong>Build a device</strong></button>
+        </div>
+
+        <article class="term" id="term-budget" aria-label="Term 1: Manage a budget">
+          <div class="term-copy">
+            <p class="eyebrow">Term 1 · Money and choices</p>
+            <h3>Manage a project budget</h3>
+            <p>Teams plan a real online event or shared resource. They compare options, stay within a total budget, and reserve a share for unexpected costs.</p>
+            <dl>
+              <div><dt>What learners practice</dt><dd>Decimal arithmetic, fractions, percentage as a share of 100, and trade-offs about how to use resources.</dd></div>
+              <div><dt>What each learner shows</dt><dd>A budget that meets both constraints, and a revised calculation using a new budget and reserve amount.</dd></div>
+            </dl>
+          </div>
+          <figure class="mission-board">
+            <figcaption>Example budget amounts</figcaption>
+            <div class="example-line"><span>Budget</span><b>100</b></div>
+            <div class="example-line"><span>Supplies</span><b>45</b></div>
+            <div class="example-line"><span>Activities</span><b>35</b></div>
+            <div class="example-line result"><span>Reserve for surprises</span><b>20%</b></div>
+          </figure>
+        </article>
+
+        <article class="term" id="term-shop" aria-label="Term 2: Launch a venture">
+          <div class="term-copy">
+            <p class="eyebrow">Term 2 · Entrepreneurship</p>
+            <h3>Launch a first venture</h3>
+            <p>Teams make a useful product or service for a real, school-approved audience. They forecast demand, observe what people request or use, and defend a decision after a cost or demand change.</p>
+            <dl>
+              <div><dt>What learners practice</dt><dd>Listening, design, pricing, totals, unit costs, and the difference between what comes in and what is spent.</dd></div>
+              <div><dt>What each learner shows</dt><dd>A demand forecast, a calculation with fresh numbers, and an explanation of what they changed after feedback.</dd></div>
+            </dl>
+          </div>
+          <figure class="mission-board shop">
+            <figcaption>Example of a materials cost increase</figcaption>
+            <div class="example-line"><span>Price per item</span><b>8</b></div>
+            <div class="example-line"><span>Original cost per item</span><b>5</b></div>
+            <div class="example-line"><span>New cost per item</span><b>7</b></div>
+            <div class="example-line result"><span>Left per item before shared costs</span><b>1</b></div>
+          </figure>
+        </article>
+
+        <article class="term" id="term-robot" aria-label="Term 3: Build a device">
+          <div class="term-copy">
+            <p class="eyebrow">Term 3 · Science and robotics</p>
+            <h3>Build a plant monitor</h3>
+            <p>Students use a home kit or a simulator to program a moisture alert. They store the threshold as a variable, test it under different conditions, and explain when the reading is reliable.</p>
+            <dl>
+              <div><dt>What learners practice</dt><dd>Variables, sensor inputs, conditions, measurement, repeatable tests, and debugging.</dd></div>
+              <div><dt>What each learner shows</dt><dd>A working demonstration and a test record showing when the system can be trusted.</dd></div>
+            </dl>
+          </div>
+          <figure class="mission-board robot">
+            <figcaption>Example device logic</figcaption>
+            <div class="example-line"><span>Input</span><b>Moisture sensor</b></div>
+            <div class="example-line"><span>Rule</span><b>Reading below threshold</b></div>
+            <div class="example-line"><span>Output</span><b>Show an alert</b></div>
+            <div class="example-line result"><span>Retest</span><b>Compare wet and dry soil</b></div>
+          </figure>
+        </article>
+
+        <details class="foundations">
+          <summary>See the full range of learning across the year</summary>
+          <div class="detail-content">
+            <ul>
+              <li><strong>Language</strong> · Literature, nonfiction, vocabulary, written argument, and speaking.</li>
+              <li><strong>Mathematics and data</strong> · Fraction operations, decimals to hundredths, common percentages, geometry, volume, measurement, and charts.</li>
+              <li><strong>Money and enterprise</strong> · Ownership, saving, budgets, demand, prices, costs, and revenue.</li>
+              <li><strong>Science and making</strong> · Matter, plant and ecosystem flows, Earth systems, fair tests, and design.</li>
+              <li><strong>Computing, AI and robotics</strong> · Sequences, loops, variables, sensors, automation, and checking AI outputs.</li>
+              <li><strong>History, geography and community</strong> · Maps, timelines, sources, consequences, and collective decisions.</li>
+              <li><strong>Arts, design and wellbeing</strong> · Creative work, visual communication, physical activity, and learning routines.</li>
+            </ul>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section wrap day" aria-labelledby="day-title">
+      <div>
+        <h2 id="day-title">A day at school</h2>
+        <p class="intro">Teaching, mentoring, teamwork, and assessment happen online. Learners read, make, and move at home. This example day uses short live blocks and leaves room for breaks and meals.</p>
+      </div>
+      <ol class="day-sequence" aria-label="Example school day">
+        <li><strong>Advisory · 15 min</strong><span>Set a goal and make a plan with the group.</span></li>
+        <li><strong>Foundations · 70 min</strong><span>Two live blocks for direct instruction and targeted practice.</span></li>
+        <li><strong>Studio · 35 min</strong><span>Build, investigate, or make a team decision with a teacher.</span></li>
+        <li><strong>Independent work · 60 min</strong><span>Read, write, calculate, or work through a new problem.</span></li>
+        <li><strong>Making and movement · 60 min</strong><span>Build at home, observe a result, or take part in an offline activity.</span></li>
+        <li><strong>Review · 20 min</strong><span>Share evidence online, give feedback, and decide what to try next.</span></li>
+      </ol>
+    </section>
+
+    <section class="section dark evidence" id="evidence" aria-labelledby="progress-title">
+      <div class="wrap">
+        <div class="section-header">
+          <h2 id="progress-title">Progress you can see</h2>
+          <p>Age bands give learners a community. Entry tasks help teachers match practice to each learner’s readiness. The cohort shares its projects and students take on harder work as they demonstrate skills.</p>
+        </div>
+        <div class="evidence-grid">
+          <article><h3>Independent challenge</h3><p>Apply an idea to a new problem, read and respond to a new text, or solve a fresh calculation without help.</p></article>
+          <article><h3>Portfolio and revisions</h3><p>Keep early drafts, prototypes, test results, and an explanation of what changed after feedback.</p></article>
+          <article><h3>Conversation and defense</h3><p>Show the work to teachers, peers, or practitioners. Explain the choices and answer a question you didn’t rehearse.</p></article>
+        </div>
+        <p class="progression"><strong>Example of mastery.</strong> A learner first calculates a cost with guidance, then works independently, and finally uses the idea in an unfamiliar situation. Term reports show dated evidence and the learner’s next priority.</p>
+      </div>
+    </section>
+
+    <section class="section program" id="program" aria-labelledby="program-title">
+      <div class="wrap">
+        <div class="section-header">
+          <h2 id="program-title">The full school program</h2>
+          <p>Thirteen years from first reading and making to a defended capstone. Open an age band to see its subjects, projects, and year-end outcomes. The <a class="plain-link" href="05-curriculum-evidence-audit.html">curriculum evidence audit</a> explains the research and assessment examples for each level.</p>
+        </div>
+        <nav class="stage-nav" aria-label="Program stages">
+          <a href="#stage-explore"><span class="eyebrow">Starting ages <span class="age-range">5–7</span></span><strong>Play and explore</strong></a>
+          <a href="#stage-make"><span class="eyebrow">Starting ages <span class="age-range">8–10</span></span><strong>Make and explain</strong></a>
+          <a href="#stage-build"><span class="eyebrow">Starting ages <span class="age-range">11–13</span></span><strong>Investigate and build</strong></a>
+          <a href="#stage-lead"><span class="eyebrow">Starting ages <span class="age-range">14–17</span></span><strong>Specialize and lead</strong></a>
+        </nav>
+        <section class="stage" id="stage-explore" aria-labelledby="stage-explore-title">
+          <div class="stage-header">
+            <span class="eyebrow">Starting ages 5–7</span>
+            <h3 id="stage-explore-title">Play and explore</h3>
+            <p>Stories, conversation, and physical making anchor these years. This planned stage pairs short live sessions and teacher-guided reading with home activities and defined caregiver support.</p>
+          </div>
+          <div class="stage-levels">
+            <details class="level" id="age-5">
+              <summary><span class="level-age">Ages 5–6</span><span class="level-title">Tell stories and make things</span></summary>
+              <div class="level-content">
+                <dl class="level-strands">
+                  <div><dt>Language and communication</dt><dd>Hear and blend sounds, match sounds to letters, read simple words, and retell a story aloud. Use drawing and early writing to share ideas. Meet the second language through songs and greetings.</dd></div>
+                  <div><dt>Mathematics and data</dt><dd>Count and compare collections, make and break apart numbers to 10, recognize shapes, and sort objects by a rule.</dd></div>
+                  <div><dt>Money and enterprise</dt><dd>Trade classroom tokens in play, distinguish a need from a want, and choose how to use a limited supply.</dd></div>
+                  <div><dt>Science and making</dt><dd>Observe weather and what living things need. Compare simple shelters by testing how different materials behave.</dd></div>
+                  <div><dt>Computing, AI and robotics</dt><dd>Give and follow step-by-step directions. Find the missing step in a familiar routine or path.</dd></div>
+                  <div><dt>History, geography and community</dt><dd>Draw a map of a familiar space, put events in order, and practice making a group rule.</dd></div>
+                  <div><dt>Arts, design and wellbeing</dt><dd>Draw, sing, move, and build with different materials. Practice taking turns and asking for help.</dd></div>
+                </dl>
+                <div class="level-projects">
+                  <h4>Projects across the year</h4>
+                  <ol>
+                    <li>Create a family or community storybook</li>
+                    <li>Build a shelter for a toy and test it</li>
+                    <li>Organize a pretend market with tokens</li>
+                  </ol>
+                  <h4>By year end</h4>
+                  <p>Retell the story, count and compare a new collection, and show which change made a model work better.</p>
+                </div>
+              </div>
+            </details>
+            <details class="level" id="age-6">
+              <summary><span class="level-age">Ages 6–7</span><span class="level-title">Follow a plan and explain a choice</span></summary>
+              <div class="level-content">
+                <dl class="level-strands">
+                  <div><dt>Language and communication</dt><dd>Read decodable stories, practice letter formation and spelling, and write simple sentences with capitals and punctuation. Use common phrases in the second language.</dd></div>
+                  <div><dt>Mathematics and data</dt><dd>Use tens and ones, add and subtract within 20, compare lengths, and organize counts on a simple chart. Make equal halves and quarters with objects.</dd></div>
+                  <div><dt>Money and enterprise</dt><dd>Record tokens earned and spent, choose between two items, and save toward a small shared goal.</dd></div>
+                  <div><dt>Science and making</dt><dd>Observe light, sound, and patterns in the sky. Compare structures of living things and record changes with drawings or numbers.</dd></div>
+                  <div><dt>Computing, AI and robotics</dt><dd>Sequence commands to move a character or device. Correct an instruction and look at how a teacher-led AI example uses patterns.</dd></div>
+                  <div><dt>History, geography and community</dt><dd>Use symbols on a map. Compare accounts of a shared event and discuss what makes a rule fair.</dd></div>
+                  <div><dt>Arts, design and wellbeing</dt><dd>Make a puppet or model, perform a short scene, and use movement and breaks to reset attention.</dd></div>
+                </dl>
+                <div class="level-projects">
+                  <h4>Projects across the year</h4>
+                  <ol>
+                    <li>Make a neighborhood map and share a route</li>
+                    <li>Grow two plants and track their changes</li>
+                    <li>Plan a small group purchase using tokens</li>
+                  </ol>
+                  <h4>By year end</h4>
+                  <p>Read an appropriate short text, explain a spending choice, and fix a broken sequence without a prompt.</p>
+                </div>
+              </div>
+            </details>
+            <details class="level" id="age-7">
+              <summary><span class="level-age">Ages 7–8</span><span class="level-title">Ask a question and look for evidence</span></summary>
+              <div class="level-content">
+                <dl class="level-strands">
+                  <div><dt>Language and communication</dt><dd>Read short books and informational texts, write organized paragraphs, and revise sentence structure and spelling. Hold a short second-language exchange.</dd></div>
+                  <div><dt>Mathematics and data</dt><dd>Add and subtract multi-digit numbers, use arrays and equal shares to prepare for multiplication and division, and read time, money, and bar charts.</dd></div>
+                  <div><dt>Money and enterprise</dt><dd>Compare prices for equal quantities, keep an income and spending record, and set a saving goal.</dd></div>
+                  <div><dt>Science and making</dt><dd>Compare materials, test what a plant needs, and model how water changes land. Use a teacher-guided test to compare designs.</dd></div>
+                  <div><dt>Computing, AI and robotics</dt><dd>Use block code with events and repeated instructions. Predict its behavior and explore how examples are used to train a model.</dd></div>
+                  <div><dt>History, geography and community</dt><dd>Build timelines of local change, compare simple maps or photographs, and take turns facilitating a decision.</dd></div>
+                  <div><dt>Arts, design and wellbeing</dt><dd>Make an illustrated explanation, compose a rhythm or movement sequence, and reflect on a team contribution.</dd></div>
+                </dl>
+                <div class="level-projects">
+                  <h4>Projects across the year</h4>
+                  <ol>
+                    <li>Make an illustrated guide to a local place</li>
+                    <li>Build and test a model to slow water runoff</li>
+                    <li>Program an animated story with a repeat</li>
+                  </ol>
+                  <h4>By year end</h4>
+                  <p>Write a clear paragraph, explain an equal-groups problem, and use observations to support a choice.</p>
+                </div>
+              </div>
+            </details>
+          </div>
+        </section>
+        <section class="stage" id="stage-make" aria-labelledby="stage-make-title">
+          <div class="stage-header">
+            <span class="eyebrow">Starting ages 8–10</span>
+            <h3 id="stage-make-title">Make and explain</h3>
+            <p>Learners build foundational knowledge, compare options, and use feedback to improve a product. The ages 10–11 cohort is the first to open.</p>
+          </div>
+          <div class="stage-levels">
+            <details class="level" id="age-8">
+              <summary><span class="level-age">Ages 8–9</span><span class="level-title">Measure, compare, and improve</span></summary>
+              <div class="level-content">
+                <dl class="level-strands">
+                  <div><dt>Language and communication</dt><dd>Read chapter books and explanations, summarize a main point, and draft and edit a procedure by hand or at a keyboard. Use routine questions in a second language.</dd></div>
+                  <div><dt>Mathematics and data</dt><dd>Build multiplication and division fluency, represent fractions on a number line, distinguish perimeter from area, and interpret measurements and graphs.</dd></div>
+                  <div><dt>Money and enterprise</dt><dd>Plan a token budget, compare the value of two offers, and explain the choices one expense makes harder.</dd></div>
+                  <div><dt>Science and making</dt><dd>Study forces, life cycles, variation, and weather hazards. Use measurements to test a prediction and improve a simple design.</dd></div>
+                  <div><dt>Computing, AI and robotics</dt><dd>Build a program with events, loops, and conditions. Identify a variable in existing code and observe how adding examples changes a model’s predictions.</dd></div>
+                  <div><dt>History, geography and community</dt><dd>Use scale and direction on maps, compare two accounts of a place, and discuss how communities share resources.</dd></div>
+                  <div><dt>Arts, design and wellbeing</dt><dd>Design a usable sign or prototype, revise it from peer feedback, and share responsibility for materials or organization.</dd></div>
+                </dl>
+                <div class="level-projects">
+                  <h4>Projects across the year</h4>
+                  <ol>
+                    <li>Redesign a confusing sign</li>
+                    <li>Run an insulation comparison with common materials</li>
+                    <li>Build a block-coded map challenge</li>
+                  </ol>
+                  <h4>By year end</h4>
+                  <p>Use measurements to justify a design change, solve a multi-step operation problem, and explain a conditional rule.</p>
+                </div>
+              </div>
+            </details>
+            <details class="level" id="age-9">
+              <summary><span class="level-age">Ages 9–10</span><span class="level-title">Test an idea with data and feedback</span></summary>
+              <div class="level-content">
+                <dl class="level-strands">
+                  <div><dt>Language and communication</dt><dd>Compare evidence across two sources, write a multi-paragraph explanation, and give a short presentation. Read and compose simple second-language messages.</dd></div>
+                  <div><dt>Mathematics and data</dt><dd>Use multi-digit operations and interpret remainders. Find equivalent fractions, add and subtract fractions with like denominators, and multiply a fraction by a whole number. Connect fractions to decimals and interpret area, angles, and charts.</dd></div>
+                  <div><dt>Money and enterprise</dt><dd>Calculate cost per item, compare different ways to save, and revise a plan when a price or budget changes.</dd></div>
+                  <div><dt>Science and making</dt><dd>Study energy transfer, circuits, waves, organism structures, and changes to Earth. Run repeat trials and explain why results vary.</dd></div>
+                  <div><dt>Computing, AI and robotics</dt><dd>Trace how a variable changes in response to input from a sensor or simulator. Compare human and machine learning and check one teacher-shown AI claim against a source.</dd></div>
+                  <div><dt>History, geography and community</dt><dd>Explain how geography influences trade or settlement. Compare maps, timelines, and firsthand accounts.</dd></div>
+                  <div><dt>Arts, design and wellbeing</dt><dd>Build a portfolio of drafts and designs. Use peer critique, set a personal activity goal, and rotate practical team roles.</dd></div>
+                </dl>
+                <div class="level-projects">
+                  <h4>Projects across the year</h4>
+                  <ol>
+                    <li>Create an interactive museum exhibit</li>
+                    <li>Build and debug a simple circuit or simulation</li>
+                    <li>Plan an activity under two different budgets</li>
+                  </ol>
+                  <h4>By year end</h4>
+                  <p>Use two sources in an explanation, calculate the cost of a revised plan, and use repeated trials to defend a conclusion.</p>
+                </div>
+              </div>
+            </details>
+            <details class="level" id="age-10" open>
+              <summary><span class="level-age">Ages 10–11</span><span class="level-title">Budget, trade, and automate <span class="founding-note">Founding cohort</span></span></summary>
+              <div class="level-content">
+                <dl class="level-strands">
+                  <div><dt>Language and communication</dt><dd>Read substantial fiction and nonfiction, explain an interpretation with evidence, write a recommendation, and handle familiar second-language exchanges.</dd></div>
+                  <div><dt>Mathematics and data</dt><dd>Add and subtract fractions with unlike denominators, multiply fractions, and model introductory unit-fraction division. Calculate with decimals to hundredths and common percentages. Use measurement conversion, volume, geometry, and graphs.</dd></div>
+                  <div><dt>Money and enterprise</dt><dd>Manage a project budget. Distinguish what a venture owns from what it earns and spends. Use costs, prices, demand, revenue, and shared expenses to explain its result.</dd></div>
+                  <div><dt>Science and making</dt><dd>Study matter, what plants need, ecosystem flows, and Earth systems. Use fair tests and repeat measurements to explain a result and revise a design.</dd></div>
+                  <div><dt>Computing, AI and robotics</dt><dd>Use variables, loops, conditions, and sensor inputs to automate a response. Train a simple classifier on teacher-prepared examples, then test a new example and check an AI recommendation independently.</dd></div>
+                  <div><dt>History, geography and community</dt><dd>Interpret maps, timelines, and sources. Negotiate in a role-based discussion and explain who is affected by a decision.</dd></div>
+                  <div><dt>Arts, design and wellbeing</dt><dd>Develop visual and creative work, build healthy movement and focus routines, and take responsibility for a defined team role.</dd></div>
+                </dl>
+                <div class="level-projects">
+                  <h4>Projects across the year</h4>
+                  <ol>
+                    <li>Fund a real group project within a budget and reserve</li>
+                    <li>Launch a venture and test real demand</li>
+                    <li>Build an automated plant monitor</li>
+                  </ol>
+                  <h4>By year end</h4>
+                  <p>Defend a project budget under new constraints, compare expected and actual demand, independently recalculate the venture’s result, and demonstrate a tested device or simulator.</p>
+                </div>
+              </div>
+            </details>
+          </div>
+        </section>
+        <section class="stage" id="stage-build" aria-labelledby="stage-build-title">
+          <div class="stage-header">
+            <span class="eyebrow">Starting ages 11–13</span>
+            <h3 id="stage-build-title">Investigate and build</h3>
+            <p>Longer projects call for more careful mathematics, testing, research, and team decisions. Learners build prototypes for real audiences and take greater responsibility for their own work.</p>
+          </div>
+          <div class="stage-levels">
+            <details class="level" id="age-11">
+              <summary><span class="level-age">Ages 11–12</span><span class="level-title">Design for someone else</span></summary>
+              <div class="level-content">
+                <dl class="level-strands">
+                  <div><dt>Language and communication</dt><dd>Compare the claims and purposes of longer texts. Write an evidence-based proposal and carry out a guided second-language interview.</dd></div>
+                  <div><dt>Mathematics and data</dt><dd>Use ratios, rates, signed numbers, variables, area, volume, and measures of center to compare designs.</dd></div>
+                  <div><dt>Money and enterprise</dt><dd>Track revenue, spending, and available cash over several periods. Compare a service and product venture and decide what to save, reinvest, or contribute to others.</dd></div>
+                  <div><dt>Science and making</dt><dd>Model forces, energy transfer, and cells. Plan a controlled comparison, track repeated measurements, and discuss error.</dd></div>
+                  <div><dt>Computing, AI and robotics</dt><dd>Translate a familiar block program into text code and test that both behave alike. Then use simple procedures and sensors to log and chart data.</dd></div>
+                  <div><dt>History, geography and community</dt><dd>Compare how communities allocate public services. Use maps and sources to explain how choices affect different groups.</dd></div>
+                  <div><dt>Arts, design and wellbeing</dt><dd>Design for accessibility, use feedback from a person outside the team, and share facilitation and project planning.</dd></div>
+                </dl>
+                <div class="level-projects">
+                  <h4>Projects across the year</h4>
+                  <ol>
+                    <li>Redesign a service for a specific user</li>
+                    <li>Build a data logger and explain its readings</li>
+                    <li>Recommend a community improvement within a budget</li>
+                  </ol>
+                  <h4>By year end</h4>
+                  <p>Use rates and evidence to defend a proposal, show an independently written program, and explain which feedback changed the design.</p>
+                </div>
+              </div>
+            </details>
+            <details class="level" id="age-12">
+              <summary><span class="level-age">Ages 12–13</span><span class="level-title">Model trade-offs and run better tests</span></summary>
+              <div class="level-content">
+                <dl class="level-strands">
+                  <div><dt>Language and communication</dt><dd>Analyze rhetoric and point of view, synthesize several sources, write an argument with a counterargument, and sustain a second-language conversation on a familiar topic.</dd></div>
+                  <div><dt>Mathematics and data</dt><dd>Use proportions, percentages, equations, scale, geometry, sampling, and probability to model trade-offs.</dd></div>
+                  <div><dt>Money and enterprise</dt><dd>Calculate simple interest and compare saving, borrowing, and pricing. Estimate demand from user evidence and explain how a cash shortage can arise.</dd></div>
+                  <div><dt>Science and making</dt><dd>Study matter, Earth systems, and energy. Define measurable variables and distinguish correlation from an explanation by testing alternatives.</dd></div>
+                  <div><dt>Computing, AI and robotics</dt><dd>Build sensor or software systems with small test cases. Compare AI outputs under different conditions and document failure patterns.</dd></div>
+                  <div><dt>History, geography and community</dt><dd>Read primary sources, compare institutions, and run a structured negotiation over a shared resource.</dd></div>
+                  <div><dt>Arts, design and wellbeing</dt><dd>Use visual storytelling or a performance to communicate uncertainty. Reflect on roles and resolve a team disagreement.</dd></div>
+                </dl>
+                <div class="level-projects">
+                  <h4>Projects across the year</h4>
+                  <ol>
+                    <li>Model household choices after a change in income</li>
+                    <li>Prototype a device for saving energy</li>
+                    <li>Negotiate a water-sharing decision</li>
+                  </ol>
+                  <h4>By year end</h4>
+                  <p>Solve an equation in a new context, defend a source-based argument, and explain limits revealed by a test.</p>
+                </div>
+              </div>
+            </details>
+            <details class="level" id="age-13">
+              <summary><span class="level-age">Ages 13–14</span><span class="level-title">Test a product and challenge a claim</span></summary>
+              <div class="level-content">
+                <dl class="level-strands">
+                  <div><dt>Language and communication</dt><dd>Read literature and long-form nonfiction, identify assumptions, write a structured research brief, and present findings with a second-language summary.</dd></div>
+                  <div><dt>Mathematics and data</dt><dd>Use linear functions, systems, transformations, and the Pythagorean theorem. Interpret scatterplots and distinguish association from causation.</dd></div>
+                  <div><dt>Money and enterprise</dt><dd>Conduct customer discovery, estimate unit costs and break-even, and model how low demand affects cash and operations.</dd></div>
+                  <div><dt>Science and making</dt><dd>Connect inheritance, variation, wave behavior, and human impacts on Earth to design questions. Use control comparisons and uncertainty to evaluate claims.</dd></div>
+                  <div><dt>Computing, AI and robotics</dt><dd>Build software or a robotic prototype with documented tests. Compare model accuracy on examples and discuss errors, privacy, and bias.</dd></div>
+                  <div><dt>History, geography and community</dt><dd>Compare historical interpretations and stakeholder incentives. Defend a policy choice in a moderated hearing.</dd></div>
+                  <div><dt>Arts, design and wellbeing</dt><dd>Develop a design identity, use critique to iterate, and lead a handoff while documenting team decisions.</dd></div>
+                </dl>
+                <div class="level-projects">
+                  <h4>Projects across the year</h4>
+                  <ol>
+                    <li>Deliver a product or service and track actual use</li>
+                    <li>Audit an AI classifier on a sample dataset</li>
+                    <li>Propose a policy and answer a panel’s questions</li>
+                  </ol>
+                  <h4>By year end</h4>
+                  <p>Build and explain a linear model, distinguish strong findings from assumptions, and defend a revised recommendation independently.</p>
+                </div>
+              </div>
+            </details>
+          </div>
+        </section>
+        <section class="stage" id="stage-lead" aria-labelledby="stage-lead-title">
+          <div class="stage-header">
+            <span class="eyebrow">Starting ages 14–17</span>
+            <h3 id="stage-lead-title">Specialize and lead</h3>
+            <p>By the final years students choose a deeper focus in enterprise, engineering, research, arts, or public purpose. Every pathway includes quantitative work, sustained writing, and a capstone.</p>
+          </div>
+          <div class="stage-levels">
+            <details class="level" id="age-14">
+              <summary><span class="level-age">Ages 14–15</span><span class="level-title">Build an argument and a working prototype</span></summary>
+              <div class="level-content">
+                <dl class="level-strands">
+                  <div><dt>Language and communication</dt><dd>Study literature and nonfiction at length, write a sourced argument, use formal citations, and complete a second-language presentation with questions.</dd></div>
+                  <div><dt>Mathematics and data</dt><dd>Use linear and quadratic relationships, coordinate geometry, geometric proof, and sampling to assess a claim.</dd></div>
+                  <div><dt>Money and enterprise</dt><dd>Read income and cash-flow records. Compare who owns assets, who makes funding decisions, and how changes in demand affect break-even.</dd></div>
+                  <div><dt>Science and making</dt><dd>Use quantitative models for motion, matter, genetics, and ecosystems. Plan repeatable experiments and report uncertainty.</dd></div>
+                  <div><dt>Computing, AI and robotics</dt><dd>Build versioned software or hardware with tests, constraints, and user feedback. Document where AI assistance was used and how it was checked.</dd></div>
+                  <div><dt>History, geography and community</dt><dd>Compare political and economic institutions through history. Use primary evidence in an argument about a public decision.</dd></div>
+                  <div><dt>Arts, design and wellbeing</dt><dd>Use a design brief and critique process, keep independent work habits, and lead a structured project review.</dd></div>
+                </dl>
+                <div class="level-projects">
+                  <h4>Projects across the year</h4>
+                  <ol>
+                    <li>Test whether a venture has a viable unit cost</li>
+                    <li>Engineer a prototype to a measurable specification</li>
+                    <li>Present a comparative history or policy argument</li>
+                  </ol>
+                  <h4>By year end</h4>
+                  <p>Deliver a testable prototype, a cited argument, and an unaided quantitative model with assumptions and limits.</p>
+                </div>
+              </div>
+            </details>
+            <details class="level" id="age-15">
+              <summary><span class="level-age">Ages 15–16</span><span class="level-title">Evaluate systems and make a decision under risk</span></summary>
+              <div class="level-content">
+                <dl class="level-strands">
+                  <div><dt>Language and communication</dt><dd>Compare challenging texts across disciplines, develop a multi-source essay, facilitate a seminar, and write an extended second-language response.</dd></div>
+                  <div><dt>Mathematics and data</dt><dd>Use exponential functions, trigonometry, regression, probability, and simulations to estimate outcomes and uncertainty.</dd></div>
+                  <div><dt>Money and enterprise</dt><dd>Use compounding to compare financial choices. Examine risk, credit, insurance, and tax assumptions in a venture forecast with downside scenarios.</dd></div>
+                  <div><dt>Science and making</dt><dd>Use energy and chemical models, inheritance, and systems ecology. Perform guided labs, analyze uncertainty, and make predictions.</dd></div>
+                  <div><dt>Computing, AI and robotics</dt><dd>Build and test a small application or model and explain its limits. Extend into physical automation through a specialist pathway.</dd></div>
+                  <div><dt>History, geography and community</dt><dd>Compare economic policies and civic institutions across countries. Negotiate across conflicting goals and document a decision.</dd></div>
+                  <div><dt>Arts, design and wellbeing</dt><dd>Develop a creative work for a real audience, delegate roles fairly, plan long assignments, and adapt habits to workload.</dd></div>
+                </dl>
+                <div class="level-projects">
+                  <h4>Projects across the year</h4>
+                  <ol>
+                    <li>Compare risk across household or venture scenarios</li>
+                    <li>Design and validate an automated system</li>
+                    <li>Lead a public-policy simulation with a decision memo</li>
+                  </ol>
+                  <h4>By year end</h4>
+                  <p>Defend a decision with scenarios and evidence, explain the mathematics unaided, and show how testing changed a system or proposal.</p>
+                </div>
+              </div>
+            </details>
+            <details class="level" id="age-16">
+              <summary><span class="level-age">Ages 16–17</span><span class="level-title">Choose a specialization and lead an investigation</span></summary>
+              <div class="level-content">
+                <dl class="level-strands">
+                  <div><dt>Language and communication</dt><dd>Read within a chosen field, write a literature review and proposal, and defend source selection. Carry out a second-language task matched to proficiency.</dd></div>
+                  <div><dt>Mathematics and data</dt><dd>Complete shared work on functions, exponential and periodic models, and statistical inference. Extend these through precalculus, data, or discrete mathematics according to readiness.</dd></div>
+                  <div><dt>Money and enterprise</dt><dd>Study financial statements, capital and ownership, family-enterprise governance, and philanthropic decisions. Model the cost and expected impact of a venture or service.</dd></div>
+                  <div><dt>Science and making</dt><dd>Deepen physics, chemistry, biology, or environmental science. Design a replicable investigation with controls and documented limitations.</dd></div>
+                  <div><dt>Computing, AI and robotics</dt><dd>Specify a program, test it against requirements, and check accessibility and impact. Build a larger system through a specialist pathway where appropriate.</dd></div>
+                  <div><dt>History, geography and community</dt><dd>Analyze institutions through history and ethics. Develop a project with stakeholders and account for community consequences.</dd></div>
+                  <div><dt>Arts, design and wellbeing</dt><dd>Create a public-facing artifact, negotiate team roles and scope, and respond to outside critique with a revised plan.</dd></div>
+                </dl>
+                <div class="level-projects">
+                  <h4>Projects across the year</h4>
+                  <ol>
+                    <li>Design an independent research proposal</li>
+                    <li>Run a mentor-reviewed prototype or field study</li>
+                    <li>Compare two strategies for funding or scaling a project</li>
+                  </ol>
+                  <h4>By year end</h4>
+                  <p>Present a feasible capstone proposal with a question, methods, timeline, success criteria, and an independent foundation check.</p>
+                </div>
+              </div>
+            </details>
+            <details class="level" id="age-17">
+              <summary><span class="level-age">Ages 17–18</span><span class="level-title">Complete and defend a capstone</span></summary>
+              <div class="level-content">
+                <dl class="level-strands">
+                  <div><dt>Language and communication</dt><dd>Write a sustained thesis or technical report, produce an accessible summary, and defend the work in an extended discussion. Demonstrate second-language progress through a portfolio task.</dd></div>
+                  <div><dt>Mathematics and data</dt><dd>Demonstrate independent modeling and quantitative reasoning. Choose advanced work such as calculus, advanced statistics, or discrete models if the prerequisites are met.</dd></div>
+                  <div><dt>Money and enterprise</dt><dd>Assess the cost, funding, operations, and risks of the capstone. Evaluate what it would take to sustain the work.</dd></div>
+                  <div><dt>Science and making</dt><dd>Complete an advanced investigation or engineering study. Preserve data, methods, and limitations so another learner can review or repeat the work.</dd></div>
+                  <div><dt>Computing, AI and robotics</dt><dd>Document and test the technology used in the capstone. Where AI is used, disclose its role and verify material outputs independently.</dd></div>
+                  <div><dt>History, geography and community</dt><dd>Analyze the historical and social context of the work, consult relevant people when feasible, and explain who benefits or bears costs.</dd></div>
+                  <div><dt>Arts, design and wellbeing</dt><dd>Prepare a polished exhibition or publication, lead a handover, and document how critique and setbacks changed the work.</dd></div>
+                </dl>
+                <div class="level-projects">
+                  <h4>Projects across the year</h4>
+                  <ol>
+                    <li>Run and document an independent capstone</li>
+                    <li>Test the findings or prototype with a relevant audience</li>
+                    <li>Exhibit the work and defend it before a panel</li>
+                  </ol>
+                  <h4>By year end</h4>
+                  <p>Submit the capstone, independent academic evidence, a documented contribution record, and an oral defense that addresses an unfamiliar question.</p>
+                </div>
+              </div>
+            </details>
+          </div>
+        </section>
+        <article class="graduation">
+          <h3>What graduates leave with</h3>
+          <p>Graduates complete a venture, research project, creative work, or technical system they can explain and take responsibility for. They test it with a relevant audience, account for its costs and consequences, and defend it individually. A portfolio and school-issued academic record document their independent writing, quantitative reasoning, scientific and technical work, and decisions. Mentors and peers form a professional network they can continue to build.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section wrap" id="launch" aria-labelledby="launch-title">
+      <div class="section-header">
+        <h2 id="launch-title">From plan to opening</h2>
+        <p>Test teaching and delivery through a four-week venture. Open with a complete school year once teachers, materials, family commitments, and the path into the following year are in place.</p>
+      </div>
+      <div class="launch-grid">
+        <ol class="launch-steps">
+          <li><div><strong>Define the founding cohort</strong><p>Confirm the first market, teaching language, live timezone band, entry year, and school records. Use a work sample and conversation to assess readiness and contribution.</p></div></li>
+          <li><div><strong>Test the first venture</strong><p>Build the unit, check student work and family support with a primary educator, and measure teacher time.</p></div></li>
+          <li><div><strong>Validate the full-time offer</strong><p>Show families the materials, timetable, and records statement. Confirm demand and staffing capacity for the full year.</p></div></li>
+          <li><div><strong>Produce the full year</strong><p>Map every learning objective and prepare teacher guides, student materials, assessments, and practical kits.</p></div></li>
+          <li><div><strong>Open one cohort</strong><p>Confirm staff coverage, remote delivery, family demand, materials, and the terms of enrollment. Publish the school records and the next-year plan families can expect.</p></div></li>
+          <li><div><strong>Grow in both directions</strong><p>Open ages 11–12 as the founding cohort advances, then build toward graduation. Open younger cohorts once their teaching model and family support are ready.</p></div></li>
+        </ol>
+        <div>
+          <article class="team">
+            <h3>What families can expect</h3>
+            <dl>
+              <div><dt>Qualified teachers</dt><dd>Lead live sessions, review student work, and adjust teaching to the learner’s needs.</dd></div>
+              <div><dt>Individual support and advising</dt><dd>A named advisor follows progress. Teachers give targeted tutoring and extension work based on each learner’s evidence.</dd></div>
+              <div><dt>Access to practitioners</dt><dd>Founders, engineers, researchers, and other practitioners critique work in supervised online sessions.</dd></div>
+              <div><dt>Discreet participation</dt><dd>The school agrees on home support with families and manages student information, mentor access, and sharing of student work.</dd></div>
+              <div><dt>A clear academic record</dt><dd>Shows demonstrated knowledge, meaningful projects, and the next stage of learning.</dd></div>
+            </dl>
+          </article>
+          <details class="open-decisions">
+            <summary>Decisions still open</summary>
+            <div class="detail-content"><p>First market and teaching language, live timezone band, opening date, tuition and staffing budget, and the records or external qualification families need. The timetable shown here is an example. External recognition depends on the pathway the school selects and verifies for remote assessment.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>Future School · Ages 5–18 · Founding cohort ages 10–11</p>
+      <button class="button print" type="button" hidden>Print or save as PDF</button>
+    </div>
+  </footer>
+
+  <script>
+    const tabList = document.querySelector('.term-tabs');
+    const tabs = Array.from(tabList.querySelectorAll('[role="tab"]'));
+    const panels = tabs.map(tab => document.getElementById(tab.getAttribute('aria-controls')));
+
+    function selectTerm(index) {
+      tabs.forEach((tab, position) => {
+        const selected = position === index;
+        tab.setAttribute('aria-selected', String(selected));
+        tab.tabIndex = selected ? 0 : -1;
+        panels[position].hidden = !selected;
+      });
+    }
+
+    tabs.forEach((tab, index) => {
+      const panel = panels[index];
+      panel.setAttribute('role', 'tabpanel');
+      panel.setAttribute('aria-labelledby', tab.id);
+      panel.removeAttribute('aria-label');
+      panel.tabIndex = 0;
+      tab.addEventListener('click', () => selectTerm(index));
+      tab.addEventListener('keydown', event => {
+        let next;
+        switch (event.key) {
+          case 'ArrowLeft': next = (index + tabs.length - 1) % tabs.length; break;
+          case 'ArrowRight': next = (index + 1) % tabs.length; break;
+          case 'Home': next = 0; break;
+          case 'End': next = tabs.length - 1; break;
+          default: return;
+        }
+        event.preventDefault();
+        selectTerm(next);
+        tabs[next].focus();
+      });
+    });
+
+    selectTerm(0);
+    tabList.hidden = false;
+
+    const printButton = document.querySelector('.print');
+    printButton.hidden = false;
+    printButton.addEventListener('click', () => window.print());
+
+    let closedDetails = [];
+    window.addEventListener('beforeprint', () => {
+      closedDetails = Array.from(document.querySelectorAll('details:not([open])'));
+      closedDetails.forEach(detail => { detail.open = true; });
+    });
+    window.addEventListener('afterprint', () => {
+      closedDetails.forEach(detail => { detail.open = false; });
+      closedDetails = [];
+    });
+  </script>
+</body>
+</html>
