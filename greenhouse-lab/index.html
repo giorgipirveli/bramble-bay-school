@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Greenhouse Field Lab · Future School</title>
+  <link rel="stylesheet" href="../venture-studio/studio.css">
+  <script src="lab.js" defer></script>
+  <style>
+    .intro{padding:28px 0 35px}
+    .intro h1{line-height:1.04;margin-bottom:11px}
+    .intro .kicker{color:#ffca95}
+    .intro p:last-child{max-width:650px;color:#def0e5}
+    .lab-layout{display:grid;grid-template-columns:1.4fr 1fr;gap:14px;align-items:start}
+    .scene{border:1px solid var(--line);border-radius:15px;overflow:hidden;background:#e1f2e0;box-shadow:var(--shadow)}
+    canvas{display:block;width:100%;height:auto}
+    figcaption{background:var(--white);padding:11px 13px}
+    .stages{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .stages button[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:var(--white)}
+    .stage{padding:19px}
+    .stage p+p{margin-top:8px}
+    .controls-form{display:grid;gap:8px;margin-top:13px}
+    .controls-form label{font-weight:700}
+    .controls-form button{justify-self:start;margin-top:4px}
+    .controls-form input,.controls-form select{min-width:120px}
+    #last-result{min-height:3.2em;margin-top:9px}
+    .log{overflow:auto;margin:14px 0}
+    table{border-collapse:collapse;width:100%;background:var(--white)}
+    th,td{text-align:left;padding:8px;border:1px solid var(--line)}
+    thead{background:var(--mint)}
+    caption{text-align:left;margin-bottom:6px;font-weight:700}
+    #reflection{margin-top:13px}
+    @media(max-width:780px){.lab-layout{grid-template-columns:1fr}}
+    @media(max-width:515px){.stages{gap:5px}.stages button{padding:7px;font-size:.9rem}}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#mission">Skip to the experiment</a>
+  <header class="top">
+    <div class="wrap mast"><a href="../index.html">Back to Bramble Bay</a><span>Greenhouse Field Lab · Ages 10–11</span></div>
+    <div class="wrap intro">
+      <p class="kicker">Field experiment</p>
+      <h1>Where should the sensor go?</h1>
+      <p><a class="button" href="xr.html">Step inside the greenhouse</a></p>
+      <p>Three beds share a greenhouse. Their readings can tell different stories. Choose a position, predict the alert, and collect evidence before you decide where to monitor.</p>
+    </div>
+  </header>
+  <main class="wrap" id="mission">
+    <nav class="stages" aria-label="Choose a sensor position">
+      <button type="button" data-bed="window" aria-pressed="true">Window tray</button>
+      <button type="button" data-bed="centre" aria-pressed="false">Centre bench</button>
+      <button type="button" data-bed="shade" aria-pressed="false">Shaded shelf</button>
+    </nav>
+    <div class="lab-layout">
+      <figure class="scene">
+        <canvas id="greenhouse" width="820" height="430" aria-hidden="true">A greenhouse model with three sensor stations.</canvas>
+        <figcaption id="scene-caption">Sensor at the window tray. Select a new position to move it.</figcaption>
+      </figure>
+      <section class="stage" aria-labelledby="test-title"><h2 id="test-title">Collect a reading</h2>
+        <p>Choose a condition. The model shows CHECK below your threshold and OK at or above it. Readings use classroom demo units.</p>
+        <form class="controls-form" id="experiment">
+          <label for="condition">When do you read the sensor?</label>
+          <select id="condition"><option value="before">Before watering</option><option value="after">After watering</option><option value="morning">The next morning</option></select>
+          <label for="threshold-green">Alert threshold · 1 to 99</label>
+          <input id="threshold-green" type="number" value="55" min="1" max="99" step="1" required>
+          <label for="prediction">What do you predict?</label>
+          <select id="prediction" required><option value="">Choose an outcome</option><option value="CHECK">CHECK · below the threshold</option><option value="OK">OK · at or above the threshold</option></select>
+          <button type="submit">Take a reading</button>
+        </form>
+        <p class="feedback" id="last-result" role="status"></p>
+      </section>
+    </div>
+    <div class="log">
+      <table><caption>Your experiment log</caption><thead><tr><th scope="col">Station</th><th scope="col">Condition</th><th scope="col">Threshold</th><th scope="col">Prediction</th><th scope="col">Reading</th><th scope="col">Alert</th></tr></thead><tbody id="log-body"><tr id="empty-row"><td colspan="6">Take your first reading to start the log.</td></tr></tbody></table>
+    </div>
+    <details id="reflection"><summary>Design a fair test and defend your choice</summary><p>Choose one condition and keep the threshold constant. Repeat measurements at two stations. Compare the station ranges. Find a reading that equals the threshold and explain the output. Decide where you would put one sensor and say what else you would need to know before caring for real plants.</p></details>
+  </main>
+  <footer class="wrap"><a href="../founding-level-ages-10-11.html">Founding year curriculum</a><span>Desktop pilot · Virtual greenhouse</span></footer>
+</body>
+</html>
